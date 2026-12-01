@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:44:16.191Z",
+  "topics": [
+    {
+      "topic": "\"운동보다 수면이 수명을 더 좌우한다\"는 최신 연구, 진짜일까?",
+      "summary": "식단·운동보다 수면이 기대수명과 더 강하게 연관됐다는 분석이 나오며 \"그동안의 건강 상식이 틀렸나?\"라는 논쟁을 일으킴",
+      "source": "ScienceAlert, 2026년 9월 22일, https://www.sciencealert.com/one-critical-factor-predicts-longevity-better-than-diet-or-exercise-study-reveals",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(운동파 vs 수면파 논쟁 유도)"
+    },
+    {
+      "topic": "잠을 많이 잘수록 좋다? \"너무 오래 자도 늙는다\"는 반전 연구",
+      "summary": "수면 부족뿐 아니라 과다 수면도 생물학적 노화와 연관된다는 U자형 연구 결과가 수면 상식을 뒤집음",
+      "source": "Nature, 2026년 10월 16일, https://www.nature.com/subjects/ageing/nature",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "저장(본인 수면시간과 비교 체크)"
+    },
+    {
+      "topic": "뇌 노화와 기억력, 사실은 \"장\"이 먼저 알고 있다",
+      "summary": "장내 미생물과 대사산물이 뇌 노화·기억력·기분과 연결된다는 UCLA 연구가 \"장이 제2의 뇌\"라는 말에 힘을 실음",
+      "source": "ScienceDaily, 2026년 10월 4일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "MIND",
+      "formatType": "기억력",
+      "viralPoint": "저장(장-뇌 연결 체크리스트)"
+    },
+    {
+      "topic": "폐경기, 뇌가 먼저 신호를 보낸다 — 혈액 속 16개 단백질의 경고",
+      "summary": "폐경 전환기 혈액 단백질 변화가 염증·알츠하이머 관련 경로와 연결된다는 분석이 40대 여성들의 불안을 자극함",
+      "source": "Lifespan Research Institute, 2026년 11월 2일, https://lifespan.io/rejuvenation-roundup-october-2026/",
+      "category": "BODY",
+      "formatType": "공포유발",
+      "viralPoint": "공유(폐경기 지인 태그)"
+    },
+    {
+      "topic": "전문가 63명에게 물었다, \"바이오해킹보다 이것부터 하라\"",
+      "summary": "고가 보충제·웨어러블보다 운동·영양밀도·수면 같은 기본기가 전문가 89% 지지를 받으며 저속노화 유행에 경종을 울림",
+      "source": "Everyday Health(U.S. News & World Report 설문 소개), 2026년 9월 1일, https://www.everydayhealth.com/healthy-living/top-strategies-for-healthy-aging-according-to-experts/",
+      "category": "RITUAL",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(기본기 체크리스트)"
+    }
+  ],
+  "rawResponse": "주제 1: \"운동보다 수면이 수명을 더 좌우한다\"는 최신 연구, 진짜일까?\n한줄요약: 식단·운동보다 수면이 기대수명과 더 강하게 연관됐다는 분석이 나오며 \"그동안의 건강 상식이 틀렸나?\"라는 논쟁을 일으킴\n출처: ScienceAlert, 2026년 9월 22일, https://www.sciencealert.com/one-critical-factor-predicts-longevity-better-than-diet-or-exercise-study-reveals\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(운동파 vs 수면파 논쟁 유도)\n\n주제 2: 잠을 많이 잘수록 좋다? \"너무 오래 자도 늙는다\"는 반전 연구\n한줄요약: 수면 부족뿐 아니라 과다 수면도 생물학적 노화와 연관된다는 U자형 연구 결과가 수면 상식을 뒤집음\n출처: Nature, 2026년 10월 16일, https://www.nature.com/subjects/ageing/nature\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 저장(본인 수면시간과 비교 체크)\n\n주제 3: 뇌 노화와 기억력, 사실은 \"장\"이 먼저 알고 있다\n한줄요약: 장내 미생물과 대사산물이 뇌 노화·기억력·기분과 연결된다는 UCLA 연구가 \"장이 제2의 뇌\"라는 말에 힘을 실음\n출처: ScienceDaily, 2026년 10월 4일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: MIND\n포맷유형: 기억력\n바이럴포인트: 저장(장-뇌 연결 체크리스트)\n\n주제 4: 폐경기, 뇌가 먼저 신호를 보낸다 — 혈액 속 16개 단백질의 경고\n한줄요약: 폐경 전환기 혈액 단백질 변화가 염증·알츠하이머 관련 경로와 연결된다는 분석이 40대 여성들의 불안을 자극함\n출처: Lifespan Research Institute, 2026년 11월 2일, https://lifespan.io/rejuvenation-roundup-october-2026/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 공유(폐경기 지인 태그)\n\n주제 5: 전문가 63명에게 물었다, \"바이오해킹보다 이것부터 하라\"\n한줄요약: 고가 보충제·웨어러블보다 운동·영양밀도·수면 같은 기본기가 전문가 89% 지지를 받으며 저속노화 유행에 경종을 울림\n출처: Everyday Health(U.S. News & World Report 설문 소개), 2026년 9월 1일, https://www.everydayhealth.com/healthy-living/top-strategies-for-healthy-aging-according-to-experts/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 저장(기본기 체크리스트)"
+}
