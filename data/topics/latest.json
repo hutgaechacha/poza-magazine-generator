@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T16:35:01.949Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:52:27.437Z",
   "topics": [
     {
-      "topic": "하루 9시간 넘게 자면 오히려 위험하다?",
-      "summary": "\"잠은 많이 잘수록 좋다\"는 상식을 뒤집는 연구가 12월 초 보도되며 4050 수면 통념에 균열을 냄",
-      "source": "매일신문 건강, 2026-12-01 전후, https://www.imaeil.com/health",
+      "topic": "몸 많이 쓰면 뇌 건강해진다는 착각",
+      "summary": "\"운동=뇌 건강\"이라는 상식과 달리, 최근 대규모 연구에서 여가 운동은 치매 위험 감소와 연관됐지만 업무상 신체활동은 오히려 치매 위험 증가와 연관된 것으로 나타나 논쟁 중",
+      "source": "ScienceDaily, \"One Type of Physical Activity Is Linked to a 20% Higher Dementia Risk,\" 2026-11-27, https://www.sciencedaily.com/news/health_medicine/fitness/",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(몸 쓰는 직업군 공감/반박 유발)"
+    },
+    {
+      "topic": "50대 이후 \"잠이 많아진 것\"이 위험 신호일 수 있다",
+      "summary": "핀란드 연구에서 50세 이후 수면시간 증가가 근로 가능 기간 단축과 관련될 수 있다고 보도되어, \"잘 자는 게 무조건 좋다\"는 통념을 흔드는 중",
+      "source": "ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026-11-28, https://www.sciencedaily.com/news/health_medicine/fitness/",
       "category": "ENERGY",
       "formatType": "공포유발",
-      "viralPoint": "댓글(본인 수면시간 자가진단 유도)"
+      "viralPoint": "저장(본인 수면시간 체크 욕구 자극)"
     },
     {
-      "topic": "'저녁형 인간'은 일찍 퇴직한다? 핀란드 연구가 던진 질문",
-      "summary": "늦게 자고 늦게 일어나는 생활습관과 건강 악화·조기 은퇴 위험의 연관성이 해외 연구로 화제가 됨",
-      "source": "ScienceDaily, 2026-11-29, https://www.sciencedaily.com/news/living_well/",
+      "topic": "하루 커피 2~3잔, 43년 추적 결과 나온 치매 위험 연관성",
+      "summary": "최대 43년간 추적한 연구에서 하루 2~3잔 카페인 커피 섭취가 낮은 치매 위험과 연관된 것으로 나타나 \"커피=건강에 안 좋다\"는 고정관념에 반박 제기",
+      "source": "ScienceDaily, \"Drinking two to three cups of caffeinated coffee daily was linked to a dramatically lower risk of dementia,\" 2026-11-07, https://www.sciencedaily.com/news/mind_brain/neuroscience/",
       "category": "MIND",
       "formatType": "해외짜집기",
-      "viralPoint": "공유(아침형/저녁형 자가테스트 유도)"
+      "viralPoint": "공유(커피 좋아하는 지인 태그 유발)"
     },
     {
-      "topic": "초가공식품, 2주 만에 뇌를 바꾼다는 연구",
-      "summary": "짧은 기간의 초가공식품 섭취가 뇌에 변화를 일으킬 수 있다는 자극적 연구 결과가 12월 초 확산됨",
-      "source": "ScienceDaily, 2026-12-02, https://www.sciencedaily.com/news/health_medicine/",
-      "category": "MIND",
-      "formatType": "공포유발",
-      "viralPoint": "저장(식단 체크리스트로 활용)"
-    },
-    {
-      "topic": "폐경기 호르몬 치료, 효과가 사람마다 다른 이유는 장내미생물?",
-      "summary": "Nature Medicine 최신 연구가 호르몬 치료 반응과 장·비뇨생식기 미생물의 연관성을 제시하며 중년 여성 건강 관리법에 새로운 화두를 던짐",
-      "source": "Nature Medicine, 2026-11-03·2026-11-13, https://www.nature.com/articles/s41591-026-04737-4 / https://www.nature.com/articles/s41591-026-04789-6",
+      "topic": "몇 년 전 먹은 약이 지금 장 상태를 바꿔놨을 수도 있다",
+      "summary": "2,500명 이상 분석 연구에서 과거 복용한 약물이 장내 미생물 구성을 수년간 바꿔놓을 수 있다는 결과가 나와, 약 복용 이력에 대한 재인식 필요성 제기",
+      "source": "ScienceDaily, \"Common Medications May Secretly Rewire Your Gut, with Effects Lasting for Years,\" 2026-11-22, https://www.sciencedaily.com/news/top/health/",
       "category": "BODY",
-      "formatType": "해외짜집기",
-      "viralPoint": "저장(폐경기 관리 정보로 보관)"
+      "formatType": "공포유발",
+      "viralPoint": "댓글(본인 복용약 경험 공유 유발)"
     },
     {
-      "topic": "대한민국 4050, 먹는 건 늘고 몸은 안 움직인다",
-      "summary": "보건당국 조사 결과 4050의 식사량은 늘고 근력운동 실천은 줄어 저속노화 실천의 민낯을 드러냄",
-      "source": "서울신문, 2026-10-09, https://amp.seoul.co.kr/news/life/health-news/2026/10/09/20261009500142",
-      "category": "RITUAL",
-      "formatType": "공포유발",
-      "viralPoint": "댓글(내 생활습관 자가진단 유도)"
+      "topic": "20분만 걸어도 기억력 뇌파가 터진다",
+      "summary": "단 한 번의 20분 운동 직후 학습·기억 관련 뇌 네트워크 활동이 증가했다는 최신 보도로, 거창한 운동 없이도 당장 실천 가능한 뇌건강 팁으로 주목",
+      "source": "ScienceDaily, \"Just 20 Minutes of Exercise Triggers a Burst of Brain Waves Linked to Memory,\" 2026-12-03, https://www.sciencedaily.com/news/top/health/",
+      "category": "ENERGY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(당장 따라할 수 있는 실천법)"
     }
   ],
-  "rawResponse": "주제 1: 하루 9시간 넘게 자면 오히려 위험하다?\n한줄요약: \"잠은 많이 잘수록 좋다\"는 상식을 뒤집는 연구가 12월 초 보도되며 4050 수면 통념에 균열을 냄\n출처: 매일신문 건강, 2026-12-01 전후, https://www.imaeil.com/health\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 수면시간 자가진단 유도)\n\n주제 2: '저녁형 인간'은 일찍 퇴직한다? 핀란드 연구가 던진 질문\n한줄요약: 늦게 자고 늦게 일어나는 생활습관과 건강 악화·조기 은퇴 위험의 연관성이 해외 연구로 화제가 됨\n출처: ScienceDaily, 2026-11-29, https://www.sciencedaily.com/news/living_well/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 공유(아침형/저녁형 자가테스트 유도)\n\n주제 3: 초가공식품, 2주 만에 뇌를 바꾼다는 연구\n한줄요약: 짧은 기간의 초가공식품 섭취가 뇌에 변화를 일으킬 수 있다는 자극적 연구 결과가 12월 초 확산됨\n출처: ScienceDaily, 2026-12-02, https://www.sciencedaily.com/news/health_medicine/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장(식단 체크리스트로 활용)\n\n주제 4: 폐경기 호르몬 치료, 효과가 사람마다 다른 이유는 장내미생물?\n한줄요약: Nature Medicine 최신 연구가 호르몬 치료 반응과 장·비뇨생식기 미생물의 연관성을 제시하며 중년 여성 건강 관리법에 새로운 화두를 던짐\n출처: Nature Medicine, 2026-11-03·2026-11-13, https://www.nature.com/articles/s41591-026-04737-4 / https://www.nature.com/articles/s41591-026-04789-6\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 저장(폐경기 관리 정보로 보관)\n\n주제 5: 대한민국 4050, 먹는 건 늘고 몸은 안 움직인다\n한줄요약: 보건당국 조사 결과 4050의 식사량은 늘고 근력운동 실천은 줄어 저속노화 실천의 민낯을 드러냄\n출처: 서울신문, 2026-10-09, https://amp.seoul.co.kr/news/life/health-news/2026/10/09/20261009500142\n카테고리: RITUAL\n포맷유형: 공포유발\n바이럴포인트: 댓글(내 생활습관 자가진단 유도)"
+  "rawResponse": "주제 1: 몸 많이 쓰면 뇌 건강해진다는 착각\n한줄요약: \"운동=뇌 건강\"이라는 상식과 달리, 최근 대규모 연구에서 여가 운동은 치매 위험 감소와 연관됐지만 업무상 신체활동은 오히려 치매 위험 증가와 연관된 것으로 나타나 논쟁 중\n출처: ScienceDaily, \"One Type of Physical Activity Is Linked to a 20% Higher Dementia Risk,\" 2026-11-27, https://www.sciencedaily.com/news/health_medicine/fitness/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(몸 쓰는 직업군 공감/반박 유발)\n\n주제 2: 50대 이후 \"잠이 많아진 것\"이 위험 신호일 수 있다\n한줄요약: 핀란드 연구에서 50세 이후 수면시간 증가가 근로 가능 기간 단축과 관련될 수 있다고 보도되어, \"잘 자는 게 무조건 좋다\"는 통념을 흔드는 중\n출처: ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026-11-28, https://www.sciencedaily.com/news/health_medicine/fitness/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 저장(본인 수면시간 체크 욕구 자극)\n\n주제 3: 하루 커피 2~3잔, 43년 추적 결과 나온 치매 위험 연관성\n한줄요약: 최대 43년간 추적한 연구에서 하루 2~3잔 카페인 커피 섭취가 낮은 치매 위험과 연관된 것으로 나타나 \"커피=건강에 안 좋다\"는 고정관념에 반박 제기\n출처: ScienceDaily, \"Drinking two to three cups of caffeinated coffee daily was linked to a dramatically lower risk of dementia,\" 2026-11-07, https://www.sciencedaily.com/news/mind_brain/neuroscience/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 공유(커피 좋아하는 지인 태그 유발)\n\n주제 4: 몇 년 전 먹은 약이 지금 장 상태를 바꿔놨을 수도 있다\n한줄요약: 2,500명 이상 분석 연구에서 과거 복용한 약물이 장내 미생물 구성을 수년간 바꿔놓을 수 있다는 결과가 나와, 약 복용 이력에 대한 재인식 필요성 제기\n출처: ScienceDaily, \"Common Medications May Secretly Rewire Your Gut, with Effects Lasting for Years,\" 2026-11-22, https://www.sciencedaily.com/news/top/health/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 복용약 경험 공유 유발)\n\n주제 5: 20분만 걸어도 기억력 뇌파가 터진다\n한줄요약: 단 한 번의 20분 운동 직후 학습·기억 관련 뇌 네트워크 활동이 증가했다는 최신 보도로, 거창한 운동 없이도 당장 실천 가능한 뇌건강 팁으로 주목\n출처: ScienceDaily, \"Just 20 Minutes of Exercise Triggers a Burst of Brain Waves Linked to Memory,\" 2026-12-03, https://www.sciencedaily.com/news/top/health/\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장(당장 따라할 수 있는 실천법)"
 }
