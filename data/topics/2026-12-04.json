@@ -1,47 +1,47 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T20:52:27.437Z",
+  "generatedAt": "2026-12-04T10:31:00.284Z",
   "topics": [
     {
-      "topic": "몸 많이 쓰면 뇌 건강해진다는 착각",
-      "summary": "\"운동=뇌 건강\"이라는 상식과 달리, 최근 대규모 연구에서 여가 운동은 치매 위험 감소와 연관됐지만 업무상 신체활동은 오히려 치매 위험 증가와 연관된 것으로 나타나 논쟁 중",
-      "source": "ScienceDaily, \"One Type of Physical Activity Is Linked to a 20% Higher Dementia Risk,\" 2026-11-27, https://www.sciencedaily.com/news/health_medicine/fitness/",
-      "category": "MIND",
-      "formatType": "공포유발",
-      "viralPoint": "댓글(몸 쓰는 직업군 공감/반박 유발)"
-    },
-    {
-      "topic": "50대 이후 \"잠이 많아진 것\"이 위험 신호일 수 있다",
-      "summary": "핀란드 연구에서 50세 이후 수면시간 증가가 근로 가능 기간 단축과 관련될 수 있다고 보도되어, \"잘 자는 게 무조건 좋다\"는 통념을 흔드는 중",
-      "source": "ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026-11-28, https://www.sciencedaily.com/news/health_medicine/fitness/",
-      "category": "ENERGY",
-      "formatType": "공포유발",
-      "viralPoint": "저장(본인 수면시간 체크 욕구 자극)"
-    },
-    {
-      "topic": "하루 커피 2~3잔, 43년 추적 결과 나온 치매 위험 연관성",
-      "summary": "최대 43년간 추적한 연구에서 하루 2~3잔 카페인 커피 섭취가 낮은 치매 위험과 연관된 것으로 나타나 \"커피=건강에 안 좋다\"는 고정관념에 반박 제기",
-      "source": "ScienceDaily, \"Drinking two to three cups of caffeinated coffee daily was linked to a dramatically lower risk of dementia,\" 2026-11-07, https://www.sciencedaily.com/news/mind_brain/neuroscience/",
+      "topic": "몇 시간 잤는지보다 \"같은 시간에 자고 깼는지\"가 더 중요하다",
+      "summary": "수면 시간 집착에서 수면 리듬 일관성으로 관심이 이동하는 최신 연구 흐름이며, 4050이 실천하기 쉬운 포인트라 바이럴 적합성 높음",
+      "source": "Alzheimer's & Dementia, 2026년 11월 18일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13778778/",
       "category": "MIND",
       "formatType": "해외짜집기",
-      "viralPoint": "공유(커피 좋아하는 지인 태그 유발)"
+      "viralPoint": "저장"
     },
     {
-      "topic": "몇 년 전 먹은 약이 지금 장 상태를 바꿔놨을 수도 있다",
-      "summary": "2,500명 이상 분석 연구에서 과거 복용한 약물이 장내 미생물 구성을 수년간 바꿔놓을 수 있다는 결과가 나와, 약 복용 이력에 대한 재인식 필요성 제기",
-      "source": "ScienceDaily, \"Common Medications May Secretly Rewire Your Gut, with Effects Lasting for Years,\" 2026-11-22, https://www.sciencedaily.com/news/top/health/",
+      "topic": "잠버릇 하나로 몸 전체가 늙는다? 장기 노화와 수면의 충격적 연관성",
+      "summary": "나쁜 수면 패턴이 폐·간·근골격·면역·뇌 등 전신 노화 지표와 연관된다는 UK Biobank 대규모 연구로 공포유발 프레임에 적합",
+      "source": "GeroScience (Springer Nature), 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w",
       "category": "BODY",
       "formatType": "공포유발",
-      "viralPoint": "댓글(본인 복용약 경험 공유 유발)"
+      "viralPoint": "공유"
     },
     {
-      "topic": "20분만 걸어도 기억력 뇌파가 터진다",
-      "summary": "단 한 번의 20분 운동 직후 학습·기억 관련 뇌 네트워크 활동이 증가했다는 최신 보도로, 거창한 운동 없이도 당장 실천 가능한 뇌건강 팁으로 주목",
-      "source": "ScienceDaily, \"Just 20 Minutes of Exercise Triggers a Burst of Brain Waves Linked to Memory,\" 2026-12-03, https://www.sciencedaily.com/news/top/health/",
-      "category": "ENERGY",
+      "topic": "자는 동안 뇌를 청소하는 시스템, 나이 들수록 고장난다",
+      "summary": "",
+      "source": "PubMed 수록 연구, 2026년 11월 13일, https://pubmed.ncbi.nlm.nih.gov/43026299/ / ScienceDaily, 2026년 11월 18일",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "저장"
+    },
+    {
+      "topic": "\"폐경 절벽\"은 과장인가 진짜인가 - 100만 명 데이터가 던진 논쟁",
+      "summary": "폐경기 급격한 신체 변화를 둘러싼 과장 논란과 실제 데이터 사이 찬반이 뚜렷해 댓글 유도에 최적화된 주제",
+      "source": "Nature Medicine 연구(2026-10-12), Newsweek 보도(2026-10-13) https://www.newsweek.com/scientists-find-sudden-health-changes-menopause-12559329 / The Sydney Morning Herald(2026-10-15) https://www.smh.com.au/lifestyle/health-and-wellness/good-marketing-not-good-biology-the-myth-of-the-menopause-cliff-20261015-p615hc.html",
+      "category": "BODY",
+      "formatType": "트렌드",
+      "viralPoint": "댓글"
+    },
+    {
+      "topic": "폐경기에 다들 챙겨먹는 영양제, 효과는 제각각이라는 연구 결과",
+      "summary": "멀티비타민·비타민D·마그네슘·프로바이오틱스 등 폐경기 보충제 사용이 흔하지만 효과 근거가 일관되지 않다는 지적으로 4050 실생활 밀착 꿀팁 콘텐츠 가능",
+      "source": "Frontiers in Global Women's Health, 2026년 10월 13일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13714707/",
+      "category": "RITUAL",
       "formatType": "꿀팁",
-      "viralPoint": "저장(당장 따라할 수 있는 실천법)"
+      "viralPoint": "저장"
     }
   ],
-  "rawResponse": "주제 1: 몸 많이 쓰면 뇌 건강해진다는 착각\n한줄요약: \"운동=뇌 건강\"이라는 상식과 달리, 최근 대규모 연구에서 여가 운동은 치매 위험 감소와 연관됐지만 업무상 신체활동은 오히려 치매 위험 증가와 연관된 것으로 나타나 논쟁 중\n출처: ScienceDaily, \"One Type of Physical Activity Is Linked to a 20% Higher Dementia Risk,\" 2026-11-27, https://www.sciencedaily.com/news/health_medicine/fitness/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(몸 쓰는 직업군 공감/반박 유발)\n\n주제 2: 50대 이후 \"잠이 많아진 것\"이 위험 신호일 수 있다\n한줄요약: 핀란드 연구에서 50세 이후 수면시간 증가가 근로 가능 기간 단축과 관련될 수 있다고 보도되어, \"잘 자는 게 무조건 좋다\"는 통념을 흔드는 중\n출처: ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026-11-28, https://www.sciencedaily.com/news/health_medicine/fitness/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 저장(본인 수면시간 체크 욕구 자극)\n\n주제 3: 하루 커피 2~3잔, 43년 추적 결과 나온 치매 위험 연관성\n한줄요약: 최대 43년간 추적한 연구에서 하루 2~3잔 카페인 커피 섭취가 낮은 치매 위험과 연관된 것으로 나타나 \"커피=건강에 안 좋다\"는 고정관념에 반박 제기\n출처: ScienceDaily, \"Drinking two to three cups of caffeinated coffee daily was linked to a dramatically lower risk of dementia,\" 2026-11-07, https://www.sciencedaily.com/news/mind_brain/neuroscience/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 공유(커피 좋아하는 지인 태그 유발)\n\n주제 4: 몇 년 전 먹은 약이 지금 장 상태를 바꿔놨을 수도 있다\n한줄요약: 2,500명 이상 분석 연구에서 과거 복용한 약물이 장내 미생물 구성을 수년간 바꿔놓을 수 있다는 결과가 나와, 약 복용 이력에 대한 재인식 필요성 제기\n출처: ScienceDaily, \"Common Medications May Secretly Rewire Your Gut, with Effects Lasting for Years,\" 2026-11-22, https://www.sciencedaily.com/news/top/health/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 복용약 경험 공유 유발)\n\n주제 5: 20분만 걸어도 기억력 뇌파가 터진다\n한줄요약: 단 한 번의 20분 운동 직후 학습·기억 관련 뇌 네트워크 활동이 증가했다는 최신 보도로, 거창한 운동 없이도 당장 실천 가능한 뇌건강 팁으로 주목\n출처: ScienceDaily, \"Just 20 Minutes of Exercise Triggers a Burst of Brain Waves Linked to Memory,\" 2026-12-03, https://www.sciencedaily.com/news/top/health/\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장(당장 따라할 수 있는 실천법)"
+  "rawResponse": "주제 1: 몇 시간 잤는지보다 \"같은 시간에 자고 깼는지\"가 더 중요하다\n한줄요약: 수면 시간 집착에서 수면 리듬 일관성으로 관심이 이동하는 최신 연구 흐름이며, 4050이 실천하기 쉬운 포인트라 바이럴 적합성 높음\n출처: Alzheimer's & Dementia, 2026년 11월 18일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13778778/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 저장\n\n주제 2: 잠버릇 하나로 몸 전체가 늙는다? 장기 노화와 수면의 충격적 연관성\n한줄요약: 나쁜 수면 패턴이 폐·간·근골격·면역·뇌 등 전신 노화 지표와 연관된다는 UK Biobank 대규모 연구로 공포유발 프레임에 적합\n출처: GeroScience (Springer Nature), 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 공유\n\n주제 3: 자는 동안 뇌를 청소하는 시스템, 나이 들수록 고장난다\n한줌요약: 수면 중 뇌척수액 흐름이 고령층에서 감소한다는 최신 연구로 \"뇌 청소\" 키워드의 직관적 공포소구가 가능\n출처: PubMed 수록 연구, 2026년 11월 13일, https://pubmed.ncbi.nlm.nih.gov/43026299/ / ScienceDaily, 2026년 11월 18일\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장\n\n주제 4: \"폐경 절벽\"은 과장인가 진짜인가 - 100만 명 데이터가 던진 논쟁\n한줄요약: 폐경기 급격한 신체 변화를 둘러싼 과장 논란과 실제 데이터 사이 찬반이 뚜렷해 댓글 유도에 최적화된 주제\n출처: Nature Medicine 연구(2026-10-12), Newsweek 보도(2026-10-13) https://www.newsweek.com/scientists-find-sudden-health-changes-menopause-12559329 / The Sydney Morning Herald(2026-10-15) https://www.smh.com.au/lifestyle/health-and-wellness/good-marketing-not-good-biology-the-myth-of-the-menopause-cliff-20261015-p615hc.html\n카테고리: BODY\n포맷유형: 트렌드\n바이럴포인트: 댓글\n\n주제 5: 폐경기에 다들 챙겨먹는 영양제, 효과는 제각각이라는 연구 결과\n한줄요약: 멀티비타민·비타민D·마그네슘·프로바이오틱스 등 폐경기 보충제 사용이 흔하지만 효과 근거가 일관되지 않다는 지적으로 4050 실생활 밀착 꿀팁 콘텐츠 가능\n출처: Frontiers in Global Women's Health, 2026년 10월 13일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13714707/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 저장"
 }
