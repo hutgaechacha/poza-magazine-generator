@@ -1,47 +1,23 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:31:00.284Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:46:12.104Z",
   "topics": [
     {
-      "topic": "몇 시간 잤는지보다 \"같은 시간에 자고 깼는지\"가 더 중요하다",
-      "summary": "수면 시간 집착에서 수면 리듬 일관성으로 관심이 이동하는 최신 연구 흐름이며, 4050이 실천하기 쉬운 포인트라 바이럴 적합성 높음",
-      "source": "Alzheimer's & Dementia, 2026년 11월 18일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13778778/",
-      "category": "MIND",
+      "topic": "단백질 많이 먹을수록 좋다는 상식, 350개 연구가 뒤집다",
+      "summary": "근육 유지 때문에 고단백을 맹신하는 4050에게 \"적게 먹을수록 노화에 유리할 수 있다\"는 리뷰 결과는 상식을 흔드는 논쟁거리임",
+      "source": "ScienceDaily, Eating Less Protein Could Slow Aging, Review of 350 Studies Finds, 2026-11-10, https://www.sciencedaily.com/news/health_medicine/menopause/",
+      "category": "BODY",
       "formatType": "해외짜집기",
-      "viralPoint": "저장"
+      "viralPoint": "댓글(찬반 논쟁 유도)"
     },
     {
-      "topic": "잠버릇 하나로 몸 전체가 늙는다? 장기 노화와 수면의 충격적 연관성",
-      "summary": "나쁜 수면 패턴이 폐·간·근골격·면역·뇌 등 전신 노화 지표와 연관된다는 UK Biobank 대규모 연구로 공포유발 프레임에 적합",
-      "source": "GeroScience (Springer Nature), 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w",
-      "category": "BODY",
-      "formatType": "공포유발",
-      "viralPoint": "공유"
-    },
-    {
-      "topic": "자는 동안 뇌를 청소하는 시스템, 나이 들수록 고장난다",
-      "summary": "",
-      "source": "PubMed 수록 연구, 2026년 11월 13일, https://pubmed.ncbi.nlm.nih.gov/43026299/ / ScienceDaily, 2026년 11월 18일",
+      "topic": "매일 먹는 수면제·불안약, 뇌를 늙게 만들고 있다면?",
+      "summary": "장기간 수면제·항불안제를 복용 중인 중년층에게 \"그 약이 인지 기능을 악화시킬 수 있다\"는 보도는 즉각적인 불안을 자극함",
+      "source": "ScienceDaily, Common Sleep and Anxiety Drugs Could Be Harming Aging Brains, 2026-11-25, https://www.sciencedaily.com/news/health_medicine/menopause/",
       "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "저장"
-    },
-    {
-      "topic": "\"폐경 절벽\"은 과장인가 진짜인가 - 100만 명 데이터가 던진 논쟁",
-      "summary": "폐경기 급격한 신체 변화를 둘러싼 과장 논란과 실제 데이터 사이 찬반이 뚜렷해 댓글 유도에 최적화된 주제",
-      "source": "Nature Medicine 연구(2026-10-12), Newsweek 보도(2026-10-13) https://www.newsweek.com/scientists-find-sudden-health-changes-menopause-12559329 / The Sydney Morning Herald(2026-10-15) https://www.smh.com.au/lifestyle/health-and-wellness/good-marketing-not-good-biology-the-myth-of-the-menopause-cliff-20261015-p615hc.html",
-      "category": "BODY",
-      "formatType": "트렌드",
-      "viralPoint": "댓글"
-    },
-    {
-      "topic": "폐경기에 다들 챙겨먹는 영양제, 효과는 제각각이라는 연구 결과",
-      "summary": "멀티비타민·비타민D·마그네슘·프로바이오틱스 등 폐경기 보충제 사용이 흔하지만 효과 근거가 일관되지 않다는 지적으로 4050 실생활 밀착 꿀팁 콘텐츠 가능",
-      "source": "Frontiers in Global Women's Health, 2026년 10월 13일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13714707/",
-      "category": "RITUAL",
-      "formatType": "꿀팁",
-      "viralPoint": "저장"
+      "viralPoint": "저장("
     }
   ],
-  "rawResponse": "주제 1: 몇 시간 잤는지보다 \"같은 시간에 자고 깼는지\"가 더 중요하다\n한줄요약: 수면 시간 집착에서 수면 리듬 일관성으로 관심이 이동하는 최신 연구 흐름이며, 4050이 실천하기 쉬운 포인트라 바이럴 적합성 높음\n출처: Alzheimer's & Dementia, 2026년 11월 18일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13778778/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 저장\n\n주제 2: 잠버릇 하나로 몸 전체가 늙는다? 장기 노화와 수면의 충격적 연관성\n한줄요약: 나쁜 수면 패턴이 폐·간·근골격·면역·뇌 등 전신 노화 지표와 연관된다는 UK Biobank 대규모 연구로 공포유발 프레임에 적합\n출처: GeroScience (Springer Nature), 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 공유\n\n주제 3: 자는 동안 뇌를 청소하는 시스템, 나이 들수록 고장난다\n한줌요약: 수면 중 뇌척수액 흐름이 고령층에서 감소한다는 최신 연구로 \"뇌 청소\" 키워드의 직관적 공포소구가 가능\n출처: PubMed 수록 연구, 2026년 11월 13일, https://pubmed.ncbi.nlm.nih.gov/43026299/ / ScienceDaily, 2026년 11월 18일\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장\n\n주제 4: \"폐경 절벽\"은 과장인가 진짜인가 - 100만 명 데이터가 던진 논쟁\n한줄요약: 폐경기 급격한 신체 변화를 둘러싼 과장 논란과 실제 데이터 사이 찬반이 뚜렷해 댓글 유도에 최적화된 주제\n출처: Nature Medicine 연구(2026-10-12), Newsweek 보도(2026-10-13) https://www.newsweek.com/scientists-find-sudden-health-changes-menopause-12559329 / The Sydney Morning Herald(2026-10-15) https://www.smh.com.au/lifestyle/health-and-wellness/good-marketing-not-good-biology-the-myth-of-the-menopause-cliff-20261015-p615hc.html\n카테고리: BODY\n포맷유형: 트렌드\n바이럴포인트: 댓글\n\n주제 5: 폐경기에 다들 챙겨먹는 영양제, 효과는 제각각이라는 연구 결과\n한줄요약: 멀티비타민·비타민D·마그네슘·프로바이오틱스 등 폐경기 보충제 사용이 흔하지만 효과 근거가 일관되지 않다는 지적으로 4050 실생활 밀착 꿀팁 콘텐츠 가능\n출처: Frontiers in Global Women's Health, 2026년 10월 13일, https://pmc.ncbi.nlm.nih.gov/articles/PMC13714707/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 저장"
+  "rawResponse": "주제 1: 단백질 많이 먹을수록 좋다는 상식, 350개 연구가 뒤집다\n한줄요약: 근육 유지 때문에 고단백을 맹신하는 4050에게 \"적게 먹을수록 노화에 유리할 수 있다\"는 리뷰 결과는 상식을 흔드는 논쟁거리임\n출처: ScienceDaily, Eating Less Protein Could Slow Aging, Review of 350 Studies Finds, 2026-11-10, https://www.sciencedaily.com/news/health_medicine/menopause/\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 댓글(찬반 논쟁 유도)\n\n주제 2: 매일 먹는 수면제·불안약, 뇌를 늙게 만들고 있다면?\n한줄요약: 장기간 수면제·항불안제를 복용 중인 중년층에게 \"그 약이 인지 기능을 악화시킬 수 있다\"는 보도는 즉각적인 불안을 자극함\n출처: ScienceDaily, Common Sleep and Anxiety Drugs Could Be Harming Aging Brains, 2026-11-25, https://www.sciencedaily.com/news/health_medicine/menopause/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장("
 }
