@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:04:06.104Z",
+  "topics": [
+    {
+      "topic": "하루 커피 2~3잔, 43년 추적했더니 치매 위험이 낮았다",
+      "summary": "최대 43년간 추적한 장기 연구에서 카페인 커피 2~3잔이 낮은 치매 위험·더 나은 인지기능과 연관됐다고 보도되며 화제. 단, 인과관계 아닌 연관성이라는 점에서 논쟁 소지가 큼.",
+      "source": "ScienceDaily, 뇌·영양 연구 뉴스, 2026년 11월 7일, https://www.sciencedaily.com/news/mind_brain/nutrition/ (원 연구 링크 미확인)",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(커피 애호가 vs 회의론자 논쟁 유발), 저장"
+    },
+    {
+      "topic": "나이 들수록 잠자는 동안 뇌의 '청소 시스템'이 고장난다?",
+      "summary": "MIT 연구진이 수면 중 뇌 노폐물 제거 기능이 나이가 들수록 약해질 수 있다고 발표하며 \"잠을 어떻게 자느냐\"가 뇌 건강의 핵심으로 재조명됨.",
+      "source": "ScienceDaily, \"MIT Discovers That Aging Weakens the Brain's Nighttime Cleaning System\", 2026년 11월 18일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/ (원 논문 URL 미확인)",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "저장(수면 습관 점검 욕구), 공유"
+    },
+    {
+      "topic": "\"단백질 많이 먹을수록 좋다\"는 틀렸다? 350개 연구가 뒤집은 상식",
+      "summary": "350개 연구를 검토한 리뷰에서 단백질 섭취를 줄이는 것이 노화를 늦출 수 있다는 결론이 나와, '고단백 신화'에 반기를 드는 논쟁적 주제로 부상.",
+      "source": "ScienceDaily, 영양 뉴스, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds\", 2026년 12월 5일, https://www.sciencedaily.com/news/health_medicine/nutrition/ (원 연구 제목·URL 미확인)",
+      "category": "BODY",
+      "formatType": "해외짜집기",
+      "viralPoint": "댓글(단백질 신봉자들의 반박 유도), 저장"
+    },
+    {
+      "topic": "비타민D 수치가 높으면 밤에 20분 더 잔다?",
+      "summary": "성인 460명 대상 연구에서 비타민D 수치가 높을수록 수면 시간이 길고 야간 각성이 적었다는 결과가 나오며 '햇빛 부족=불면' 담론이 재점화됨.",
+      "source": "ScienceDaily, \"Low Vitamin D Levels May Be Costing You Sleep Every Night\", 2026년 12월 2일, https://www.sciencedaily.com/news/health_medicine/nutrition/ (원 연구 제목·URL 미확인)",
+      "category": "ENERGY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(실천 가능한 팁), 공유"
+    }
+  ],
+  "rawResponse": "주제 1: 하루 커피 2~3잔, 43년 추적했더니 치매 위험이 낮았다\n한줄요약: 최대 43년간 추적한 장기 연구에서 카페인 커피 2~3잔이 낮은 치매 위험·더 나은 인지기능과 연관됐다고 보도되며 화제. 단, 인과관계 아닌 연관성이라는 점에서 논쟁 소지가 큼.\n출처: ScienceDaily, 뇌·영양 연구 뉴스, 2026년 11월 7일, https://www.sciencedaily.com/news/mind_brain/nutrition/ (원 연구 링크 미확인)\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(커피 애호가 vs 회의론자 논쟁 유발), 저장\n\n주제 2: 나이 들수록 잠자는 동안 뇌의 '청소 시스템'이 고장난다?\n한줄요약: MIT 연구진이 수면 중 뇌 노폐물 제거 기능이 나이가 들수록 약해질 수 있다고 발표하며 \"잠을 어떻게 자느냐\"가 뇌 건강의 핵심으로 재조명됨.\n출처: ScienceDaily, \"MIT Discovers That Aging Weakens the Brain's Nighttime Cleaning System\", 2026년 11월 18일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/ (원 논문 URL 미확인)\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 저장(수면 습관 점검 욕구), 공유\n\n주제 3: \"단백질 많이 먹을수록 좋다\"는 틀렸다? 350개 연구가 뒤집은 상식\n한줄요약: 350개 연구를 검토한 리뷰에서 단백질 섭취를 줄이는 것이 노화를 늦출 수 있다는 결론이 나와, '고단백 신화'에 반기를 드는 논쟁적 주제로 부상.\n출처: ScienceDaily, 영양 뉴스, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds\", 2026년 12월 5일, https://www.sciencedaily.com/news/health_medicine/nutrition/ (원 연구 제목·URL 미확인)\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 댓글(단백질 신봉자들의 반박 유도), 저장\n\n주제 4: 비타민D 수치가 높으면 밤에 20분 더 잔다?\n한줄요약: 성인 460명 대상 연구에서 비타민D 수치가 높을수록 수면 시간이 길고 야간 각성이 적었다는 결과가 나오며 '햇빛 부족=불면' 담론이 재점화됨.\n출처: ScienceDaily, \"Low Vitamin D Levels May Be Costing You Sleep Every Night\", 2026년 12월 2일, https://www.sciencedaily.com/news/health_medicine/nutrition/ (원 연구 제목·URL 미확인)\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장(실천 가능한 팁), 공유\n\n주제 "
+}
