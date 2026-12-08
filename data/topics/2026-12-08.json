@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:59:10.521Z",
+  "topics": [
+    {
+      "topic": "멜라토닌 장기 복용, 심장에는 괜찮을까?",
+      "summary": "만성 불면 성인의 장기 멜라토닌 사용과 심부전 위험 상승을 보도한 예비 연구로, \"무해한 수면 보조제\"라는 통념에 의문을 던짐",
+      "source": "ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026년 12월 6일, https://www.sciencedaily.com/news/living_well/",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(멜라토닌 복용 경험 공유), 저장"
+    },
+    {
+      "topic": "갱년기, 기억력 저하가 단순 노화가 아닐 수도 있다",
+      "summary": "호르몬 변화가 뇌 구조·연결성에 영향을 줄 수 있다는 최신 연구로, 갱년기 건망증을 다르게 봐야 한다는 논의가 확산 중",
+      "source": "Nature, \"Menopause can speed up brain ageing — hormone therapy might protect it,\" 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y",
+      "category": "MIND",
+      "formatType": "기억력",
+      "viralPoint": "저장(4050 여성 공감), 공유"
+    },
+    {
+      "topic": "\"오래 자면 건강하다\"는 착각, 50대 이후엔 다르다",
+      "summary": "50세 이후 9시간 이상 수면이 오히려 건강 경고 신호일 수 있다는 핀란드 연구 보도로, 수면 시간에 대한 상식을 뒤집음",
+      "source": "ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026년 11월 28일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(자기 수면시간 체크), 저장"
+    },
+    {
+      "topic": "장수하려면 몇 보, 얼마나 빨리 걸어야 할까",
+      "summary": "걷기의 양과 속도에 대한 '적정 지점'을 다룬 연구로, 고강도 운동보다 지속가능한 걷기 루틴에 다시 주목하는 흐름",
+      "source": "The Washington Post Well+Being, \"Scientists may have found the walking sweet spot for longevity,\" 2026년 12월 4일, https://www.washingtonpost.com/wellbeing/",
+      "category": "RITUAL",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(실천 가능한 수치 정보)"
+    },
+    {
+      "topic": "저속노화, 결국 답은 새로운 성분이 아니라 이 3가지",
+      "summary": "건강수명 관련 최신 리뷰가 식사의 질·규칙적 신체활동·건강한 수면을 일관된 핵심 요소로 재확인, 유행 성분 중심 트렌드에 제동",
+      "source": "PubMed 등재 리뷰, \"Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors—A Narrative Review,\" 2026년 11월 17일, https://pubmed.ncbi.nlm.nih.gov/43092931/",
+      "category": "TREND",
+      "formatType": "해외짜집기",
+      "viralPoint": "저장(기본으로 돌아가는 체크리스트)"
+    }
+  ],
+  "rawResponse": "주제 1: 멜라토닌 장기 복용, 심장에는 괜찮을까?\n한줄요약: 만성 불면 성인의 장기 멜라토닌 사용과 심부전 위험 상승을 보도한 예비 연구로, \"무해한 수면 보조제\"라는 통념에 의문을 던짐\n출처: ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026년 12월 6일, https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(멜라토닌 복용 경험 공유), 저장\n\n주제 2: 갱년기, 기억력 저하가 단순 노화가 아닐 수도 있다\n한줄요약: 호르몬 변화가 뇌 구조·연결성에 영향을 줄 수 있다는 최신 연구로, 갱년기 건망증을 다르게 봐야 한다는 논의가 확산 중\n출처: Nature, \"Menopause can speed up brain ageing — hormone therapy might protect it,\" 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y\n카테고리: MIND\n포맷유형: 기억력\n바이럴포인트: 저장(4050 여성 공감), 공유\n\n주제 3: \"오래 자면 건강하다\"는 착각, 50대 이후엔 다르다\n한줄요약: 50세 이후 9시간 이상 수면이 오히려 건강 경고 신호일 수 있다는 핀란드 연구 보도로, 수면 시간에 대한 상식을 뒤집음\n출처: ScienceDaily, \"Sleeping 9 Hours a Night After 50 May Be a Surprising Warning Sign,\" 2026년 11월 28일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(자기 수면시간 체크), 저장\n\n주제 4: 장수하려면 몇 보, 얼마나 빨리 걸어야 할까\n한줄요약: 걷기의 양과 속도에 대한 '적정 지점'을 다룬 연구로, 고강도 운동보다 지속가능한 걷기 루틴에 다시 주목하는 흐름\n출처: The Washington Post Well+Being, \"Scientists may have found the walking sweet spot for longevity,\" 2026년 12월 4일, https://www.washingtonpost.com/wellbeing/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 저장(실천 가능한 수치 정보)\n\n주제 5: 저속노화, 결국 답은 새로운 성분이 아니라 이 3가지\n한줄요약: 건강수명 관련 최신 리뷰가 식사의 질·규칙적 신체활동·건강한 수면을 일관된 핵심 요소로 재확인, 유행 성분 중심 트렌드에 제동\n출처: PubMed 등재 리뷰, \"Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors—A Narrative Review,\" 2026년 11월 17일, https://pubmed.ncbi.nlm.nih.gov/43092931/\n카테고리: TREND\n포맷유형: 해외짜집기\n바이럴포인트: 저장(기본으로 돌아가는 체크리스트)"
+}
