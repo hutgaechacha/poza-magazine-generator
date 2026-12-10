@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:12:22.603Z",
+  "topics": [
+    {
+      "topic": "수면 보조제 멜라토닌, 장기 복용하면 심부전 위험 90% 증가?",
+      "summary": "4050이 흔히 먹는 멜라토닌이 심장 위험과 연관됐다는 예비 연구가 나와 수면제 의존층에게 경각심을 줄 시점임",
+      "source": "ScienceDaily, 2026-12-06, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure\" (https://www.sciencedaily.com/news/health_medicine/dietary_supplements/)",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(본인 복용 경험 공유), 저장(의료진 상담 체크리스트)"
+    },
+    {
+      "topic": "초가공식품, 8.8백만명 분석에서 드러난 8가지 건강 위험",
+      "summary": "역대급 규모(880만명) 분석 결과가 나와 식습관 경고 콘텐츠로 신뢰도와 임팩트를 동시에 잡을 수 있음",
+      "source": "ScienceDaily, 2026-11-30, \"Massive Study of 8.8 Million People Links Ultra-Processed Foods to Eight Major Health Risks\" (https://www.sciencedaily.com/news/health_medicine/staying_healthy/)",
+      "category": "BODY",
+      "formatType": "공포유발",
+      "viralPoint": "저장(내 식탁 점검 리스트), 공유(가족에게 경고)"
+    },
+    {
+      "topic": "예일대 51개 임상연구 종합 \"노화방지 보충제, 효과 근거 부족하다\"",
+      "summary": "장수 보충제 시장이 커지는 가운데 명문대 연구가 \"운동·식사가 보충제보다 낫다\"고 정면 반박해 논쟁거리로 적합함",
+      "source": "ScienceDaily, 2026-11-13, \"Yale scientists reveal what really slows aging and what doesn't\" (https://www.sciencedaily.com/releases",
+      "category": "미분류",
+      "formatType": "",
+      "viralPoint": ""
+    }
+  ],
+  "rawResponse": "주제 1: 수면 보조제 멜라토닌, 장기 복용하면 심부전 위험 90% 증가?\n한줄요약: 4050이 흔히 먹는 멜라토닌이 심장 위험과 연관됐다는 예비 연구가 나와 수면제 의존층에게 경각심을 줄 시점임\n출처: ScienceDaily, 2026-12-06, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure\" (https://www.sciencedaily.com/news/health_medicine/dietary_supplements/)\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 복용 경험 공유), 저장(의료진 상담 체크리스트)\n\n주제 2: 초가공식품, 8.8백만명 분석에서 드러난 8가지 건강 위험\n한줄요약: 역대급 규모(880만명) 분석 결과가 나와 식습관 경고 콘텐츠로 신뢰도와 임팩트를 동시에 잡을 수 있음\n출처: ScienceDaily, 2026-11-30, \"Massive Study of 8.8 Million People Links Ultra-Processed Foods to Eight Major Health Risks\" (https://www.sciencedaily.com/news/health_medicine/staying_healthy/)\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 저장(내 식탁 점검 리스트), 공유(가족에게 경고)\n\n주제 3: 예일대 51개 임상연구 종합 \"노화방지 보충제, 효과 근거 부족하다\"\n한줄요약: 장수 보충제 시장이 커지는 가운데 명문대 연구가 \"운동·식사가 보충제보다 낫다\"고 정면 반박해 논쟁거리로 적합함\n출처: ScienceDaily, 2026-11-13, \"Yale scientists reveal what really slows aging and what doesn't\" (https://www.sciencedaily.com/releases"
+}
