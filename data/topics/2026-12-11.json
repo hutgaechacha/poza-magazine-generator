@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T10:47:23.467Z",
+  "topics": [
+    {
+      "topic": "먹는 콜라겐, 효과 있다는 증거 약하다",
+      "summary": "2026년 9월 발표 논문이 콜라겐 보충제의 피부 노화 개선 효과를 뒷받침하는 기존 메타분석 자체가 신뢰할 수 없다고 지적하면서 콜라겐 시장 전체에 의문이 제기됨",
+      "source": "Journal of Cosmetic Dermatology, 2026-09-28, https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/",
+      "category": "BODY",
+      "formatType": "공포유발",
+      "viralPoint": "저장"
+    },
+    {
+      "topic": "\"생체나이 낮췄다\"는 검사 결과, 믿어도 될까",
+      "summary": "2026년 11월 발표된 51개 임상 연구 분석에 따르면 식사·운동으로 후성유전학적 나이 지표는 낮아지지만 그게 실제 수명 연장을 의미하는지는 불확실하다는 지적이 나옴",
+      "source": "Nature Medicine 관련 연구 소개, ScienceDaily, 2026-11-13(갱신 2026-12-10), https://www.sciencedaily.com/releases/2026/11/261112230452.htm",
+      "category": "TREND",
+      "formatType": "생체나이",
+      "viralPoint": "댓글"
+    },
+    {
+      "topic": "제로 음료 즐겨 마시는 사람, 기억력 저하 더 빠르다는 연구",
+      "summary": "2026년 10월 ScienceDaily가 소개한 대규모 연구에서 인공감미료 섭취량이 높을수록 인지 기능 저하 속도가 빨랐다는 결과가 나와 제로 열풍에 경고등이 켜짐",
+      "source": "ScienceDaily, 2026-10-29, https://www.sciencedaily.com/news/mind_brain/nutrition/",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "저장"
+    },
+    {
+      "topic": "오메가-3 보충제, 뇌까지 도달해도 기억력은 안 좋아진다",
+      "summary": "2년간 진행된 임상시험에서 생선기름 보충제가 뇌 속 오메가",
+      "source": "",
+      "category": "미분류",
+      "formatType": "",
+      "viralPoint": ""
+    }
+  ],
+  "rawResponse": "주제 1: 먹는 콜라겐, 효과 있다는 증거 약하다\n한줄요약: 2026년 9월 발표 논문이 콜라겐 보충제의 피부 노화 개선 효과를 뒷받침하는 기존 메타분석 자체가 신뢰할 수 없다고 지적하면서 콜라겐 시장 전체에 의문이 제기됨\n출처: Journal of Cosmetic Dermatology, 2026-09-28, https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 저장\n\n주제 2: \"생체나이 낮췄다\"는 검사 결과, 믿어도 될까\n한줄요약: 2026년 11월 발표된 51개 임상 연구 분석에 따르면 식사·운동으로 후성유전학적 나이 지표는 낮아지지만 그게 실제 수명 연장을 의미하는지는 불확실하다는 지적이 나옴\n출처: Nature Medicine 관련 연구 소개, ScienceDaily, 2026-11-13(갱신 2026-12-10), https://www.sciencedaily.com/releases/2026/11/261112230452.htm\n카테고리: TREND\n포맷유형: 생체나이\n바이럴포인트: 댓글\n\n주제 3: 제로 음료 즐겨 마시는 사람, 기억력 저하 더 빠르다는 연구\n한줄요약: 2026년 10월 ScienceDaily가 소개한 대규모 연구에서 인공감미료 섭취량이 높을수록 인지 기능 저하 속도가 빨랐다는 결과가 나와 제로 열풍에 경고등이 켜짐\n출처: ScienceDaily, 2026-10-29, https://www.sciencedaily.com/news/mind_brain/nutrition/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장\n\n주제 4: 오메가-3 보충제, 뇌까지 도달해도 기억력은 안 좋아진다\n한줄요약: 2년간 진행된 임상시험에서 생선기름 보충제가 뇌 속 오메가"
+}
