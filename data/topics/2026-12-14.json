@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:21:23.763Z",
+  "topics": [
+    {
+      "topic": "멜라토닌 매일 먹었는데 심부전 위험 90% 증가?",
+      "summary": "만성 불면으로 멜라토닌을 장기 복용해온 4050 세대라면 바로 멈칫할 결과가 최근 보도됨. 아직 예비 연구지만 \"매일 먹는 수면 보충제\"에 대한 불안을 건드리는 타이밍",
+      "source": "ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(멜라토닌 복용 경험 공유), 저장(복용 중단 여부 고민)"
+    },
+    {
+      "topic": "커피 2~3잔, 치매 위험 낮춘다? 43년 추적한 결과",
+      "summary": "최대 43년 추적한 장기 연구에서 하루 2~3잔 커피와 치매 위험 감소의 연관성이 보도됨. 카페인=나쁘다는 통념과 반대되는 메시지라 저장 욕구 자극",
+      "source": "ScienceDaily, \"Drinking 2–3 Cups of Coffee a Day Linked to Dramatically Lower Dementia Risk,\" 2026년 11월 7일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "MIND",
+      "formatType": "해외짜집기",
+      "viralPoint": "저장(매일 실천 가능한 습관), 공유(커피 좋아하는 지인 태그)"
+    },
+    {
+      "topic": "단백질 많이 먹을수록 좋다? 350개 연구가 뒤집은 상식",
+      "summary": "350개 연구 리뷰에서 단백질 섭취를 줄이는 게 노화를 늦출 가능성이 제기됨. 단백질 챙겨 먹기 열풍 중인 4050에게는 정면으로 부딪히는 논쟁적 주제",
+      "source": "ScienceDaily, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds,\" 2026년 10월, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "BODY",
+      "formatType": "해외짜집기",
+      "viralPoint": "댓글(단백질 더 먹을지 줄일지 논쟁), 공유"
+    },
+    {
+      "topic": "잠 9시간 이상 자면 오히려 위험할 수 있다?",
+      "summary": "심장질환이 있는 경우 9시간 이상 수면이 사망 위험 증가와 연관됐다는 연구 보도. \"많이 자면 좋다\"는 상식을 뒤집는 불안 자극형 소재",
+      "source": "Medical News Today, \"Sleeping 9 hours or more linked to higher death risk in heart disease,\" 2026년 11월, https://www.medicalnewstoday.com/news",
+      "category": "ENERGY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(본인 수면시간 공유), 저장"
+    },
+    {
+      "topic": "하루 1분 활동으로 혈당 스파이크 40% 감소",
+      "summary": "짧은 활동만으로 혈당 급등을 막을 수 있다는 실용적 결과가 최근 보도됨. 식후 걷기 등 바로 적용 가능한 꿀팁으로 저장 욕구가 높음",
+      "source": "The Washington Post Well+Being, \"Just one minute of this activity may cut blood sugar spikes by 40 percent,\" 2026년 11월 20일, https://www.washingtonpost.com/wellbeing/",
+      "category": "BODY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(식후 루틴으로 바로 적용), 공유"
+    }
+  ],
+  "rawResponse": "주제 1: 멜라토닌 매일 먹었는데 심부전 위험 90% 증가?\n한줄요약: 만성 불면으로 멜라토닌을 장기 복용해온 4050 세대라면 바로 멈칫할 결과가 최근 보도됨. 아직 예비 연구지만 \"매일 먹는 수면 보충제\"에 대한 불안을 건드리는 타이밍\n출처: ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(멜라토닌 복용 경험 공유), 저장(복용 중단 여부 고민)\n\n주제 2: 커피 2~3잔, 치매 위험 낮춘다? 43년 추적한 결과\n한줄요약: 최대 43년 추적한 장기 연구에서 하루 2~3잔 커피와 치매 위험 감소의 연관성이 보도됨. 카페인=나쁘다는 통념과 반대되는 메시지라 저장 욕구 자극\n출처: ScienceDaily, \"Drinking 2–3 Cups of Coffee a Day Linked to Dramatically Lower Dementia Risk,\" 2026년 11월 7일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 저장(매일 실천 가능한 습관), 공유(커피 좋아하는 지인 태그)\n\n주제 3: 단백질 많이 먹을수록 좋다? 350개 연구가 뒤집은 상식\n한줄요약: 350개 연구 리뷰에서 단백질 섭취를 줄이는 게 노화를 늦출 가능성이 제기됨. 단백질 챙겨 먹기 열풍 중인 4050에게는 정면으로 부딪히는 논쟁적 주제\n출처: ScienceDaily, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds,\" 2026년 10월, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 댓글(단백질 더 먹을지 줄일지 논쟁), 공유\n\n주제 4: 잠 9시간 이상 자면 오히려 위험할 수 있다?\n한줄요약: 심장질환이 있는 경우 9시간 이상 수면이 사망 위험 증가와 연관됐다는 연구 보도. \"많이 자면 좋다\"는 상식을 뒤집는 불안 자극형 소재\n출처: Medical News Today, \"Sleeping 9 hours or more linked to higher death risk in heart disease,\" 2026년 11월, https://www.medicalnewstoday.com/news\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 수면시간 공유), 저장\n\n주제 5: 하루 1분 활동으로 혈당 스파이크 40% 감소\n한줄요약: 짧은 활동만으로 혈당 급등을 막을 수 있다는 실용적 결과가 최근 보도됨. 식후 걷기 등 바로 적용 가능한 꿀팁으로 저장 욕구가 높음\n출처: The Washington Post Well+Being, \"Just one minute of this activity may cut blood sugar spikes by 40 percent,\" 2026년 11월 20일, https://www.washingtonpost.com/wellbeing/\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장(식후 루틴으로 바로 적용), 공유"
+}
