@@ -1,47 +1,47 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T15:16:32.234Z",
+  "generatedAt": "2026-12-16T09:26:03.500Z",
   "topics": [
     {
-      "topic": "폐경기 호르몬 치료, 뇌 노화까지 막아줄까?",
-      "summary": "폐경기 호르몬 치료가 치매 예방과 연관될 수 있다는 초기 연구 결과가 나왔지만 치매 예방 목적의 치료 시작은 아직 시기상조임",
-      "source": "Nature, 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y / StudyFinds, 2026년 11월 9일, https://studyfinds.com/menopause-hormone-therapy-protects-womens-brains/",
+      "topic": "멜라토닌 장기 복용, 심부전 위험 90% 증가?",
+      "summary": "수면 보조제로 흔히 쓰는 멜라토닌의 장기 복용이 심부전·입원·사망 위험과 관련됐다는 대규모 예비 분석이 나오며 4050 수면제 의존층에게 경각심을 줄 소재임",
+      "source": "ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026-12-06, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "category": "BODY",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(멜라토닌 복용 경험 공유), 저장(위험 신호 체크용)"
+    },
+    {
+      "topic": "완벽한 수면 강박이 오히려 불면을 부른다",
+      "summary": "웨어러블로 수면 점수를 매일 체크하는 문화가 확산되는 가운데, 그 집착 자체가 수면을 방해한다는 역설적 연구 결과가 보도되며 건강 앱 이용자 다수의 공감을 살 주제",
+      "source": "ScienceDaily, \"Our Obsession With Perfect Sleep May Be What's Keeping Us Awake,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/",
       "category": "MIND",
       "formatType": "해외짜집기",
-      "viralPoint": "저장"
+      "viralPoint": "공유(수면 앱 쓰는 지인 태그), 댓글(내 수면 점수 공유)"
     },
     {
-      "topic": "폐경기 혈액 단백질, 치매 위험을 미리 알려줄까?",
-      "summary": "폐경 관련 혈액 단백질 패턴이 염증·알츠하이머 생물학적 과정과 연관됐다는 연구 결과로, 폐경 후 인지건강 관리에 대한 경각심을 높일 수 있는 주제임",
-      "source": "Nature Medicine/PubMed, 2026년 9월 2일, https://pubmed.ncbi.nlm.nih.gov/42773212/",
-      "category": "BODY",
+      "topic": "주 1회 집밥, 치매 위험 최대 67% 낮춘다는 연구",
+      "summary": "식단 성분보다 '요리라는 행위' 자체가 뇌건강과 연관된다는 새로운 관찰연구 결과로, 치매를 두려워하는 4050에게 즉시 실천 가능한 메시지를 줄 수 있는 소재",
+      "source": "ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/",
+      "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "댓글"
+      "viralPoint": "저장(치매 예방 습관 리스트), 공유(부모님께 전달)"
     },
     {
-      "topic": "장-뇌 축, 장내 미생물이 치매까지 좌우한다?",
-      "summary": "장내 미생물 대사물질이 생쥐의 뇌 기능에 영향을 준 연구 결과로, 장건강과 뇌건강 연결 트렌드가 확산되는 초기 단계임",
-      "source": "Nature Microbiology/MedicalXpress, 2026년 12월 14일, https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html",
+      "topic": "생선 vs 치킨 vs 소고기, 우울증 위험 가장 낮춘 단백질은?",
+      "summary": "22개 연구를 분석한 결과 생선 섭취가 우울·불안 지표와 가장 일관된 긍정적 연관을 보였다는 보도로, '무엇을 먹느냐'와 기분의 연결고리를 실용적으로 다룰 수 있는 주제",
+      "source": "ScienceDaily, \"Fish, Chicken, or Beef? One Is Linked to a 17% Lower Risk of Depression,\" 2026-12-15, https://www.sciencedaily.com/news/living_well/",
       "category": "BODY",
-      "formatType": "트렌드",
-      "viralPoint": "저장"
-    },
-    {
-      "topic": "\"대마초가 잠에 좋다\"는 믿음, 35년 연구가 뒤집다",
-      "summary": "35년간 축적된 데이터가 대마초 사용과 더 분절된 수면의 연관성을 제기하며 기존 상식에 반기를 들었음",
-      "source": "The Washington Post, 2026년 10월 30일, https://www.washingtonpost.com/wellbeing/",
-      "category": "ENERGY",
-      "formatType": "공포유발",
-      "viralPoint": "댓글"
-    },
-    {
-      "topic": "단백질 더 먹어야 한다는 말, 진짜일까?",
-      "summary": "스탠퍼드 전문가들이 단백질 과잉 섭취 홍보를 경계해야 한다고 지적하며, 저속노화 소비자들의 단백질 강박에 제동을 걸었음",
-      "source": "ScienceDaily, 2026년 12월 14일, https://www.sciencedaily.com/news/health_medicine/nutrition/",
-      "category": "RITUAL",
       "formatType": "꿀팁",
-      "viralPoint": "공유"
+      "viralPoint": "저장(식단 비교표), 댓글(선호 단백질 투표)"
+    },
+    {
+      "topic": "장수의 기준이 '수명'에서 '기능'으로 바뀌고 있다",
+      "summary": "GLP-1 시대에 단순히 오래 사는 것보다 근력·이동성·독립성 같은 '기능적 건강노화'가 저속노화 담론의 새 기준으로 떠오르며, 보충제·건강식품 과장광고를 점검할 시의성 있는 주제",
+      "source": "Nutritional Outlook, \"Defining Healthy Aging and Longevity in the GLP-1 Era,\" 2026-12-02, https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era",
+      "category": "TREND",
+      "formatType": "트렌드",
+      "viralPoint": "저장(기능 체크리스트), 공유(저속노화 관심층)"
     }
   ],
-  "rawResponse": "주제 1: 폐경기 호르몬 치료, 뇌 노화까지 막아줄까?\n한줄요약: 폐경기 호르몬 치료가 치매 예방과 연관될 수 있다는 초기 연구 결과가 나왔지만 치매 예방 목적의 치료 시작은 아직 시기상조임\n출처: Nature, 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y / StudyFinds, 2026년 11월 9일, https://studyfinds.com/menopause-hormone-therapy-protects-womens-brains/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 저장\n\n주제 2: 폐경기 혈액 단백질, 치매 위험을 미리 알려줄까?\n한줄요약: 폐경 관련 혈액 단백질 패턴이 염증·알츠하이머 생물학적 과정과 연관됐다는 연구 결과로, 폐경 후 인지건강 관리에 대한 경각심을 높일 수 있는 주제임\n출처: Nature Medicine/PubMed, 2026년 9월 2일, https://pubmed.ncbi.nlm.nih.gov/42773212/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글\n\n주제 3: 장-뇌 축, 장내 미생물이 치매까지 좌우한다?\n한줄요약: 장내 미생물 대사물질이 생쥐의 뇌 기능에 영향을 준 연구 결과로, 장건강과 뇌건강 연결 트렌드가 확산되는 초기 단계임\n출처: Nature Microbiology/MedicalXpress, 2026년 12월 14일, https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html\n카테고리: BODY\n포맷유형: 트렌드\n바이럴포인트: 저장\n\n주제 4: \"대마초가 잠에 좋다\"는 믿음, 35년 연구가 뒤집다\n한줄요약: 35년간 축적된 데이터가 대마초 사용과 더 분절된 수면의 연관성을 제기하며 기존 상식에 반기를 들었음\n출처: The Washington Post, 2026년 10월 30일, https://www.washingtonpost.com/wellbeing/\n카테고리: ENERGY\n포맷유형: 공포유발\n바이럴포인트: 댓글\n\n주제 5: 단백질 더 먹어야 한다는 말, 진짜일까?\n한줄요약: 스탠퍼드 전문가들이 단백질 과잉 섭취 홍보를 경계해야 한다고 지적하며, 저속노화 소비자들의 단백질 강박에 제동을 걸었음\n출처: ScienceDaily, 2026년 12월 14일, https://www.sciencedaily.com/news/health_medicine/nutrition/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 공유"
+  "rawResponse": "주제 1: 멜라토닌 장기 복용, 심부전 위험 90% 증가?\n한줄요약: 수면 보조제로 흔히 쓰는 멜라토닌의 장기 복용이 심부전·입원·사망 위험과 관련됐다는 대규모 예비 분석이 나오며 4050 수면제 의존층에게 경각심을 줄 소재임\n출처: ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026-12-06, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글(멜라토닌 복용 경험 공유), 저장(위험 신호 체크용)\n\n주제 2: 완벽한 수면 강박이 오히려 불면을 부른다\n한줄요약: 웨어러블로 수면 점수를 매일 체크하는 문화가 확산되는 가운데, 그 집착 자체가 수면을 방해한다는 역설적 연구 결과가 보도되며 건강 앱 이용자 다수의 공감을 살 주제\n출처: ScienceDaily, \"Our Obsession With Perfect Sleep May Be What's Keeping Us Awake,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 공유(수면 앱 쓰는 지인 태그), 댓글(내 수면 점수 공유)\n\n주제 3: 주 1회 집밥, 치매 위험 최대 67% 낮춘다는 연구\n한줄요약: 식단 성분보다 '요리라는 행위' 자체가 뇌건강과 연관된다는 새로운 관찰연구 결과로, 치매를 두려워하는 4050에게 즉시 실천 가능한 메시지를 줄 수 있는 소재\n출처: ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장(치매 예방 습관 리스트), 공유(부모님께 전달)\n\n주제 4: 생선 vs 치킨 vs 소고기, 우울증 위험 가장 낮춘 단백질은?\n한줄요약: 22개 연구를 분석한 결과 생선 섭취가 우울·불안 지표와 가장 일관된 긍정적 연관을 보였다는 보도로, '무엇을 먹느냐'와 기분의 연결고리를 실용적으로 다룰 수 있는 주제\n출처: ScienceDaily, \"Fish, Chicken, or Beef? One Is Linked to a 17% Lower Risk of Depression,\" 2026-12-15, https://www.sciencedaily.com/news/living_well/\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장(식단 비교표), 댓글(선호 단백질 투표)\n\n주제 5: 장수의 기준이 '수명'에서 '기능'으로 바뀌고 있다\n한줄요약: GLP-1 시대에 단순히 오래 사는 것보다 근력·이동성·독립성 같은 '기능적 건강노화'가 저속노화 담론의 새 기준으로 떠오르며, 보충제·건강식품 과장광고를 점검할 시의성 있는 주제\n출처: Nutritional Outlook, \"Defining Healthy Aging and Longevity in the GLP-1 Era,\" 2026-12-02, https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era\n카테고리: TREND\n포맷유형: 트렌드\n바이럴포인트: 저장(기능 체크리스트), 공유(저속노화 관심층)"
 }
