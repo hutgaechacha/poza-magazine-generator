@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:26:03.500Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:42:34.605Z",
   "topics": [
     {
-      "topic": "멜라토닌 장기 복용, 심부전 위험 90% 증가?",
-      "summary": "수면 보조제로 흔히 쓰는 멜라토닌의 장기 복용이 심부전·입원·사망 위험과 관련됐다는 대규모 예비 분석이 나오며 4050 수면제 의존층에게 경각심을 줄 소재임",
-      "source": "ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026-12-06, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
-      "category": "BODY",
-      "formatType": "공포유발",
-      "viralPoint": "댓글(멜라토닌 복용 경험 공유), 저장(위험 신호 체크용)"
-    },
-    {
-      "topic": "완벽한 수면 강박이 오히려 불면을 부른다",
-      "summary": "웨어러블로 수면 점수를 매일 체크하는 문화가 확산되는 가운데, 그 집착 자체가 수면을 방해한다는 역설적 연구 결과가 보도되며 건강 앱 이용자 다수의 공감을 살 주제",
-      "source": "ScienceDaily, \"Our Obsession With Perfect Sleep May Be What's Keeping Us Awake,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/",
-      "category": "MIND",
-      "formatType": "해외짜집기",
-      "viralPoint": "공유(수면 앱 쓰는 지인 태그), 댓글(내 수면 점수 공유)"
-    },
-    {
-      "topic": "주 1회 집밥, 치매 위험 최대 67% 낮춘다는 연구",
-      "summary": "식단 성분보다 '요리라는 행위' 자체가 뇌건강과 연관된다는 새로운 관찰연구 결과로, 치매를 두려워하는 4050에게 즉시 실천 가능한 메시지를 줄 수 있는 소재",
-      "source": "ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/",
+      "topic": "폐경기 호르몬 치료, 뇌 노화까지 늦춘다?",
+      "summary": "70세 여성 352명 관찰 연구에서 생식 기간·호르몬 치료와 뇌 소혈관 손상 감소의 연관성이 보고되며 4050 여성 사이 화제",
+      "source": "Neurology, 2026.11.4 / Nature, 2026.11.24, https://www.nature.com/articles/d41586-026-03667-y",
       "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "저장(치매 예방 습관 리스트), 공유(부모님께 전달)"
+      "viralPoint": "댓글"
     },
     {
-      "topic": "생선 vs 치킨 vs 소고기, 우울증 위험 가장 낮춘 단백질은?",
-      "summary": "22개 연구를 분석한 결과 생선 섭취가 우울·불안 지표와 가장 일관된 긍정적 연관을 보였다는 보도로, '무엇을 먹느냐'와 기분의 연결고리를 실용적으로 다룰 수 있는 주제",
-      "source": "ScienceDaily, \"Fish, Chicken, or Beef? One Is Linked to a 17% Lower Risk of Depression,\" 2026-12-15, https://www.sciencedaily.com/news/living_well/",
-      "category": "BODY",
-      "formatType": "꿀팁",
-      "viralPoint": "저장(식단 비교표), 댓글(선호 단백질 투표)"
-    },
-    {
-      "topic": "장수의 기준이 '수명'에서 '기능'으로 바뀌고 있다",
-      "summary": "GLP-1 시대에 단순히 오래 사는 것보다 근력·이동성·독립성 같은 '기능적 건강노화'가 저속노화 담론의 새 기준으로 떠오르며, 보충제·건강식품 과장광고를 점검할 시의성 있는 주제",
-      "source": "Nutritional Outlook, \"Defining Healthy Aging and Longevity in the GLP-1 Era,\" 2026-12-02, https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era",
+      "topic": "알츠하이머 치료기기, 수년 기다린 임상시험에서 결국 효과 없음",
+      "summary": "빛·소리로 뇌를 자극하는 웰니스 기기의 인지개선 효과가 장기 임상시험에서 확인되지 않아, 뇌건강 기기 과장광고 주의보",
+      "source": "Nature, 2026.11.17, \"Light and sound therapy for Alzheimer's flops in long-anticipated trial\"",
       "category": "TREND",
-      "formatType": "트렌드",
-      "viralPoint": "저장(기능 체크리스트), 공유(저속노화 관심층)"
+      "formatType": "공포유발",
+      "viralPoint": "공유"
+    },
+    {
+      "topic": "\"나이 들면 기억력 나빠진다\"는 통념, 틀렸다",
+      "summary": "21만 9천명 분석 결과 최근 세대 노년층이 이전 세대보다 기억력을 더 오래 유지, 노화=기억력 저하 공식이 깨짐",
+      "source": "Nature, 2026.11.19, \"People entering old age now have better memory than their parents did\"",
+      "category": "MIND",
+      "formatType": "기억력",
+      "viralPoint": "저장"
+    },
+    {
+      "topic": "장수 보충제, 수명 연장 증거는 사실 부족하다",
+      "summary": "커지는 장수 보충제 시장과 달리 실제 인간 수명 연장을 입증한 보충제는 거의 없다는 회의론 제기",
+      "source": "The Guardian, 2026.12.11, https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
+      "category": "TREND",
+      "formatType": "공포유발",
+      "viralPoint": "댓글"
+    },
+    {
+      "topic": "숙면의 비밀은 잠들기 직전이 아니라 '낮 시간'에 있다",
+      "summary": "밤 수면의 질을 결정하는 건 취침 루틴이 아니라 낮 동안의 빛 노출과 생체리듬이라는 최신 관점 제시",
+      "source": "ScienceDaily, 2026.12.14, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", https://www.sciencedaily.com/news/living_well/",
+      "category": "ENERGY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장"
     }
   ],
-  "rawResponse": "주제 1: 멜라토닌 장기 복용, 심부전 위험 90% 증가?\n한줄요약: 수면 보조제로 흔히 쓰는 멜라토닌의 장기 복용이 심부전·입원·사망 위험과 관련됐다는 대규모 예비 분석이 나오며 4050 수면제 의존층에게 경각심을 줄 소재임\n출처: ScienceDaily, \"Popular Sleep Supplement Linked to a 90% Higher Risk of Heart Failure,\" 2026-12-06, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글(멜라토닌 복용 경험 공유), 저장(위험 신호 체크용)\n\n주제 2: 완벽한 수면 강박이 오히려 불면을 부른다\n한줄요약: 웨어러블로 수면 점수를 매일 체크하는 문화가 확산되는 가운데, 그 집착 자체가 수면을 방해한다는 역설적 연구 결과가 보도되며 건강 앱 이용자 다수의 공감을 살 주제\n출처: ScienceDaily, \"Our Obsession With Perfect Sleep May Be What's Keeping Us Awake,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/\n카테고리: MIND\n포맷유형: 해외짜집기\n바이럴포인트: 공유(수면 앱 쓰는 지인 태그), 댓글(내 수면 점수 공유)\n\n주제 3: 주 1회 집밥, 치매 위험 최대 67% 낮춘다는 연구\n한줄요약: 식단 성분보다 '요리라는 행위' 자체가 뇌건강과 연관된다는 새로운 관찰연구 결과로, 치매를 두려워하는 4050에게 즉시 실천 가능한 메시지를 줄 수 있는 소재\n출처: ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk,\" 2026-12-10, https://www.sciencedaily.com/news/living_well/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장(치매 예방 습관 리스트), 공유(부모님께 전달)\n\n주제 4: 생선 vs 치킨 vs 소고기, 우울증 위험 가장 낮춘 단백질은?\n한줄요약: 22개 연구를 분석한 결과 생선 섭취가 우울·불안 지표와 가장 일관된 긍정적 연관을 보였다는 보도로, '무엇을 먹느냐'와 기분의 연결고리를 실용적으로 다룰 수 있는 주제\n출처: ScienceDaily, \"Fish, Chicken, or Beef? One Is Linked to a 17% Lower Risk of Depression,\" 2026-12-15, https://www.sciencedaily.com/news/living_well/\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장(식단 비교표), 댓글(선호 단백질 투표)\n\n주제 5: 장수의 기준이 '수명'에서 '기능'으로 바뀌고 있다\n한줄요약: GLP-1 시대에 단순히 오래 사는 것보다 근력·이동성·독립성 같은 '기능적 건강노화'가 저속노화 담론의 새 기준으로 떠오르며, 보충제·건강식품 과장광고를 점검할 시의성 있는 주제\n출처: Nutritional Outlook, \"Defining Healthy Aging and Longevity in the GLP-1 Era,\" 2026-12-02, https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era\n카테고리: TREND\n포맷유형: 트렌드\n바이럴포인트: 저장(기능 체크리스트), 공유(저속노화 관심층)"
+  "rawResponse": "주제 1: 폐경기 호르몬 치료, 뇌 노화까지 늦춘다?\n한줄요약: 70세 여성 352명 관찰 연구에서 생식 기간·호르몬 치료와 뇌 소혈관 손상 감소의 연관성이 보고되며 4050 여성 사이 화제\n출처: Neurology, 2026.11.4 / Nature, 2026.11.24, https://www.nature.com/articles/d41586-026-03667-y\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글\n\n주제 2: 알츠하이머 치료기기, 수년 기다린 임상시험에서 결국 효과 없음\n한줄요약: 빛·소리로 뇌를 자극하는 웰니스 기기의 인지개선 효과가 장기 임상시험에서 확인되지 않아, 뇌건강 기기 과장광고 주의보\n출처: Nature, 2026.11.17, \"Light and sound therapy for Alzheimer's flops in long-anticipated trial\"\n카테고리: TREND\n포맷유형: 공포유발\n바이럴포인트: 공유\n\n주제 3: \"나이 들면 기억력 나빠진다\"는 통념, 틀렸다\n한줄요약: 21만 9천명 분석 결과 최근 세대 노년층이 이전 세대보다 기억력을 더 오래 유지, 노화=기억력 저하 공식이 깨짐\n출처: Nature, 2026.11.19, \"People entering old age now have better memory than their parents did\"\n카테고리: MIND\n포맷유형: 기억력\n바이럴포인트: 저장\n\n주제 4: 장수 보충제, 수명 연장 증거는 사실 부족하다\n한줄요약: 커지는 장수 보충제 시장과 달리 실제 인간 수명 연장을 입증한 보충제는 거의 없다는 회의론 제기\n출처: The Guardian, 2026.12.11, https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life\n카테고리: TREND\n포맷유형: 공포유발\n바이럴포인트: 댓글\n\n주제 5: 숙면의 비밀은 잠들기 직전이 아니라 '낮 시간'에 있다\n한줄요약: 밤 수면의 질을 결정하는 건 취침 루틴이 아니라 낮 동안의 빛 노출과 생체리듬이라는 최신 관점 제시\n출처: ScienceDaily, 2026.12.14, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장"
 }
