@@ -1,47 +1,31 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T00:12:26.419Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:06:29.197Z",
   "topics": [
     {
-      "topic": "폐경기 호르몬치료, 치매 예방 효과 있을까",
-      "summary": "2026년 11월 미국신경과학회·Nature에서 에스트로겐 노출 기간과 호르몬치료가 뇌혈관·기억력 지표와 연관된다는 연구가 보도되며 4050 여성 사이 관심이 급증함",
-      "source": "미국신경과학회(AAN) 2026.11.04, Nature 2026.11.24(12.16 업데이트), Healthline 2026.11.15",
-      "category": "BODY",
+      "topic": "폐경기 호르몬 치료, 뇌 노화를 막아줄까 vs 오히려 위험할까",
+      "summary": "4050 여성의 최대 관심사인 폐경과 인지저하를 다룬 최신 학회 발표로, 호르몬 치료 효과를 둘러싼 논쟁이 뜨거움",
+      "source": "Nature, \"Menopause can speed up brain ageing — hormone therapy might protect it\", 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y",
+      "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "댓글(본인 경험담 공유), 저장"
+      "viralPoint": "댓글(자신의 폐경 경험·호르몬 치료 여부를 공유하고 싶어함)"
     },
     {
-      "topic": "\"단백질 많이 먹을수록 좋다\"는 상식이 틀렸다?",
-      "summary": "2026년 12월 ScienceDaily 보도에서 단백질 섭취를 줄이는 쪽이 수명에 더 유리할 수 있다는 연구가 소개되며 고단백 식단 통념에 반하는 논쟁거리로 부상함",
-      "source": "ScienceDaily 2026.12.16, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\"",
-      "category": "RITUAL",
-      "formatType": "트렌드",
-      "viralPoint": "댓글(찬반 논쟁), 공유"
-    },
-    {
-      "topic": "치매 환자는 살집 있는 게 오래 산다?",
-      "summary": "2026년 12월 ScienceDaily에서 치매 진단 시 과체중군이 정상체중군보다 최대 27% 낮은 사망위험을 보였다는 상식 밖 연구 결과가 보도됨",
-      "source": "ScienceDaily 2026.12.08, \"People With Dementia Who Carry Extra Weight May Live Longer\"",
-      "category": "BODY",
-      "formatType": "공포유발",
-      "viralPoint": "저장, 댓글(가족 치매 경험 공유)"
-    },
-    {
-      "topic": "나이 들수록 운동하기 싫은 건 의지가 아니라 뇌 때문",
-      "summary": "2026년 11월 Neuroscience News가 노화에 따른 세로토닌 회로가 운동 동기를 억제한다는 동물실험 결과를 보도하며 \"의지박약\" 프레임을 뒤집음",
-      "source": "Neuroscience News 2026.11.23, \"Why We Slow Down With Age: Brain Serotonin Blocks Movement\" (원 논문 Metabolism 2026.11.23)",
+      "topic": "\"잠 안 올 때 대마초\" 상식을 뒤집은 장기 연구",
+      "summary": "수면 보조로 알려진 대마초가 오히려 수면의 질을 떨어뜨린다는 반전 연구가 최근 보도되며 상식 파괴형 콘텐츠로 적합",
+      "source": "ScienceDaily, \"Cannabis may be doing more harm than good for sleep\", 2026년 12월 11일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
       "category": "ENERGY",
       "formatType": "해외짜집기",
-      "viralPoint": "공유(자기합리화 공감), 저장"
+      "viralPoint": "저장(수면 보조 습관을 다시 점검하고 싶어함)"
     },
     {
-      "topic": "건강관리에 '시간대'를 더하라 - 생체리듬 루틴",
-      "summary": "2026년 12월 npj 저널 리뷰가 수면·식사·운동을 언제 하느냐까지 생활습관 관리 축에 포함하자고 제안하며 루틴 재설계 트렌드로 주목받음",
-      "source": "npj Biological Timing and Sleep 2026.12.17, \"Circ",
+      "topic": "집밥 주 1회만 해도 치매 위험 25% 낮아진다는 연구",
+      "summary": "당장 실천 가능한 행동(집밥 주 1회)과 치매라는",
+      "source": "",
       "category": "미분류",
       "formatType": "",
       "viralPoint": ""
     }
   ],
-  "rawResponse": "주제 1: 폐경기 호르몬치료, 치매 예방 효과 있을까\n한줄요약: 2026년 11월 미국신경과학회·Nature에서 에스트로겐 노출 기간과 호르몬치료가 뇌혈관·기억력 지표와 연관된다는 연구가 보도되며 4050 여성 사이 관심이 급증함\n출처: 미국신경과학회(AAN) 2026.11.04, Nature 2026.11.24(12.16 업데이트), Healthline 2026.11.15\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 경험담 공유), 저장\n\n주제 2: \"단백질 많이 먹을수록 좋다\"는 상식이 틀렸다?\n한줄요약: 2026년 12월 ScienceDaily 보도에서 단백질 섭취를 줄이는 쪽이 수명에 더 유리할 수 있다는 연구가 소개되며 고단백 식단 통념에 반하는 논쟁거리로 부상함\n출처: ScienceDaily 2026.12.16, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\"\n카테고리: RITUAL\n포맷유형: 트렌드\n바이럴포인트: 댓글(찬반 논쟁), 공유\n\n주제 3: 치매 환자는 살집 있는 게 오래 산다?\n한줄요약: 2026년 12월 ScienceDaily에서 치매 진단 시 과체중군이 정상체중군보다 최대 27% 낮은 사망위험을 보였다는 상식 밖 연구 결과가 보도됨\n출처: ScienceDaily 2026.12.08, \"People With Dementia Who Carry Extra Weight May Live Longer\"\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 저장, 댓글(가족 치매 경험 공유)\n\n주제 4: 나이 들수록 운동하기 싫은 건 의지가 아니라 뇌 때문\n한줄요약: 2026년 11월 Neuroscience News가 노화에 따른 세로토닌 회로가 운동 동기를 억제한다는 동물실험 결과를 보도하며 \"의지박약\" 프레임을 뒤집음\n출처: Neuroscience News 2026.11.23, \"Why We Slow Down With Age: Brain Serotonin Blocks Movement\" (원 논문 Metabolism 2026.11.23)\n카테고리: ENERGY\n포맷유형: 해외짜집기\n바이럴포인트: 공유(자기합리화 공감), 저장\n\n주제 5: 건강관리에 '시간대'를 더하라 - 생체리듬 루틴\n한줄요약: 2026년 12월 npj 저널 리뷰가 수면·식사·운동을 언제 하느냐까지 생활습관 관리 축에 포함하자고 제안하며 루틴 재설계 트렌드로 주목받음\n출처: npj Biological Timing and Sleep 2026.12.17, \"Circ"
+  "rawResponse": "주제 1: 폐경기 호르몬 치료, 뇌 노화를 막아줄까 vs 오히려 위험할까\n한줄요약: 4050 여성의 최대 관심사인 폐경과 인지저하를 다룬 최신 학회 발표로, 호르몬 치료 효과를 둘러싼 논쟁이 뜨거움\n출처: Nature, \"Menopause can speed up brain ageing — hormone therapy might protect it\", 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(자신의 폐경 경험·호르몬 치료 여부를 공유하고 싶어함)\n\n주제 2: \"잠 안 올 때 대마초\" 상식을 뒤집은 장기 연구\n한줄요약: 수면 보조로 알려진 대마초가 오히려 수면의 질을 떨어뜨린다는 반전 연구가 최근 보도되며 상식 파괴형 콘텐츠로 적합\n출처: ScienceDaily, \"Cannabis may be doing more harm than good for sleep\", 2026년 12월 11일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: ENERGY\n포맷유형: 해외짜집기\n바이럴포인트: 저장(수면 보조 습관을 다시 점검하고 싶어함)\n\n주제 3: 집밥 주 1회만 해도 치매 위험 25% 낮아진다는 연구\n한줄요약: 당장 실천 가능한 행동(집밥 주 1회)과 치매라는 "
 }
