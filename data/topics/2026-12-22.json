@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:33:33.949Z",
+  "topics": [
+    {
+      "topic": "\"단백질을 줄이면 더 오래 산다?\" — 고단백 장수 공식 뒤집기",
+      "summary": "\"무조건 단백질 많이\"가 정답이라 믿어온 4050에게 완전히 반대되는 연구 결과라 논쟁 유발 최적",
+      "source": "ScienceDaily, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\", 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "category": "RITUAL",
+      "formatType": "공포유발",
+      "viralPoint": "댓글 (단백질 보충제 먹는 사람들 반박/옹호 논쟁 유도)"
+    },
+    {
+      "topic": "일주일에 한 번 집밥만 해도 치매 위험 67% 낮아진다?",
+      "summary": "거창한 치매 예방법 대신 \"요리\"라는 의외의 생활 습관이라 공유욕구 자극",
+      "source": "ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk\", 2026년 12월 10일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "저장 (부모님께 공유하고 싶은 수치형 콘텐츠)"
+    },
+    {
+      "topic": "잠을 못 자면 폐·간·뇌가 실제 나이보다 늙는다",
+      "summary": "\"수면=뇌건강\"이라는 통념을 깨고 전신 장기 노화와 연결한 최신 연구라 공포감 자극",
+      "source": "GeroScience, \"Association of sleep patterns with organ aging: a large community-based study\", 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w",
+      "category": "ENERGY",
+      "formatType": "생체나이",
+      "viralPoint": "저장 (내 수면 습관 체크리스트로 활용)"
+    },
+    {
+      "topic": "운동 안 해도 근육 늘었다? 중년 크레아틴 12주 실험",
+      "summary": "헬스 안 하는 4050도 보충제만으로 근력 증가 가능하다는 실용적 꿀팁이라 당장 적용 욕구 자극",
+      "source": "ScienceDaily, \"12-week study found creatine supplementation helped middle-aged adults gain lean tissue and strength\", 2026년 12월 13일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "category": "BODY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장 (복용법/주의사항 정리형 콘텐츠로 저장률 높음)"
+    },
+    {
+      "topic": "밤잠의 질은 '아침 햇빛'에서 결정된다",
+      "summary": "잠들기 직전 루틴만 신경 쓰던 통념을 깨고 아침 습관으로 포커스를 옮기는 실용 꿀팁",
+      "source": "ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026년 12월 14일, https://www.sciencedaily.com/news/living_well/",
+      "category": "ENERGY",
+      "formatType": "꿀팁",
+      "viralPoint": "공"
+    }
+  ],
+  "rawResponse": "주제 1: \"단백질을 줄이면 더 오래 산다?\" — 고단백 장수 공식 뒤집기\n한줄요약: \"무조건 단백질 많이\"가 정답이라 믿어온 4050에게 완전히 반대되는 연구 결과라 논쟁 유발 최적\n출처: ScienceDaily, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\", 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: RITUAL\n포맷유형: 공포유발\n바이럴포인트: 댓글 (단백질 보충제 먹는 사람들 반박/옹호 논쟁 유도)\n\n주제 2: 일주일에 한 번 집밥만 해도 치매 위험 67% 낮아진다?\n한줄요약: 거창한 치매 예방법 대신 \"요리\"라는 의외의 생활 습관이라 공유욕구 자극\n출처: ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk\", 2026년 12월 10일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장 (부모님께 공유하고 싶은 수치형 콘텐츠)\n\n주제 3: 잠을 못 자면 폐·간·뇌가 실제 나이보다 늙는다\n한줄요약: \"수면=뇌건강\"이라는 통념을 깨고 전신 장기 노화와 연결한 최신 연구라 공포감 자극\n출처: GeroScience, \"Association of sleep patterns with organ aging: a large community-based study\", 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w\n카테고리: ENERGY\n포맷유형: 생체나이\n바이럴포인트: 저장 (내 수면 습관 체크리스트로 활용)\n\n주제 4: 운동 안 해도 근육 늘었다? 중년 크레아틴 12주 실험\n한줄요약: 헬스 안 하는 4050도 보충제만으로 근력 증가 가능하다는 실용적 꿀팁이라 당장 적용 욕구 자극\n출처: ScienceDaily, \"12-week study found creatine supplementation helped middle-aged adults gain lean tissue and strength\", 2026년 12월 13일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장 (복용법/주의사항 정리형 콘텐츠로 저장률 높음)\n\n주제 5: 밤잠의 질은 '아침 햇빛'에서 결정된다\n한줄요약: 잠들기 직전 루틴만 신경 쓰던 통념을 깨고 아침 습관으로 포커스를 옮기는 실용 꿀팁\n출처: ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026년 12월 14일, https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 공"
+}
