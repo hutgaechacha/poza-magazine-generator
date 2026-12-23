@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:33:33.949Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:02:13.185Z",
   "topics": [
     {
-      "topic": "\"단백질을 줄이면 더 오래 산다?\" — 고단백 장수 공식 뒤집기",
-      "summary": "\"무조건 단백질 많이\"가 정답이라 믿어온 4050에게 완전히 반대되는 연구 결과라 논쟁 유발 최적",
-      "source": "ScienceDaily, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\", 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
-      "category": "RITUAL",
-      "formatType": "공포유발",
-      "viralPoint": "댓글 (단백질 보충제 먹는 사람들 반박/옹호 논쟁 유도)"
-    },
-    {
-      "topic": "일주일에 한 번 집밥만 해도 치매 위험 67% 낮아진다?",
-      "summary": "거창한 치매 예방법 대신 \"요리\"라는 의외의 생활 습관이라 공유욕구 자극",
-      "source": "ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk\", 2026년 12월 10일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "topic": "근육이 빠지면 뇌도 늙는다? 치매 위험 신호",
+      "summary": "체중계 숫자보다 근육량이 뇌 건강의 진짜 지표일 수 있다는 최신 보도라 40대 이상에게 경각심을 줄 만함",
+      "source": "ScienceDaily, Nutrition News, 2026년 12월 21일, https://www.sciencedaily.com/news/health_medicine/nutrition/",
       "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "저장 (부모님께 공유하고 싶은 수치형 콘텐츠)"
+      "viralPoint": "저장 (내 근육량 체크해봐야겠다는 심리 자극)"
     },
     {
-      "topic": "잠을 못 자면 폐·간·뇌가 실제 나이보다 늙는다",
-      "summary": "\"수면=뇌건강\"이라는 통념을 깨고 전신 장기 노화와 연결한 최신 연구라 공포감 자극",
-      "source": "GeroScience, \"Association of sleep patterns with organ aging: a large community-based study\", 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w",
-      "category": "ENERGY",
-      "formatType": "생체나이",
-      "viralPoint": "저장 (내 수면 습관 체크리스트로 활용)"
-    },
-    {
-      "topic": "운동 안 해도 근육 늘었다? 중년 크레아틴 12주 실험",
-      "summary": "헬스 안 하는 4050도 보충제만으로 근력 증가 가능하다는 실용적 꿀팁이라 당장 적용 욕구 자극",
-      "source": "ScienceDaily, \"12-week study found creatine supplementation helped middle-aged adults gain lean tissue and strength\", 2026년 12월 13일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "topic": "매일 먹던 멜라토닌, 심장에 위험 신호일 수도",
+      "summary": "수면 보조제로 흔히 쓰는 멜라토닌 장기 복용이 심부전·입원 위험과 연관됐다는 대규모 분석이라 복용자들의 불안을 건드림",
+      "source": "ScienceDaily, Psychology Research News, 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/psychology/",
       "category": "BODY",
-      "formatType": "꿀팁",
-      "viralPoint": "저장 (복용법/주의사항 정리형 콘텐츠로 저장률 높음)"
+      "formatType": "공포유발",
+      "viralPoint": "댓글 (멜라토닌 복용 중인 지인 태그하며 논쟁 유발)"
     },
     {
-      "topic": "밤잠의 질은 '아침 햇빛'에서 결정된다",
-      "summary": "잠들기 직전 루틴만 신경 쓰던 통념을 깨고 아침 습관으로 포커스를 옮기는 실용 꿀팁",
-      "source": "ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026년 12월 14일, https://www.sciencedaily.com/news/living_well/",
+      "topic": "\"단백질 줄이면 더 오래 산다\"는 역설적 저속노화론",
+      "summary": "근감소 예방 위해 단백질 챙기라는 기존 상식과 정면충돌하는 주장이라 4050 사이 찬반 논쟁 유발 가능",
+      "source": "ScienceDaily, Menopause News·Healthy Aging News, 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/menopause/ · https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
+      "category": "RITUAL",
+      "formatType": "트렌드",
+      "viralPoint": "공유 (단백질 챙겨먹던 사람들 사이 뜨거운 반응 예상)"
+    },
+    {
+      "topic": "낮잠 많이 자면 건강하다는 착각, 뇌 노화 신호일 수도",
+      "summary": "'낮잠=휴식'이라는 통념을 깨고 잦은 낮잠이 치매 위험과 연관될 수 있다는 해외 연구라 상식 역전 소재로 적합함",
+      "source": "ScienceDaily, Living Well News, 2026년 12월 20일, https://www.sciencedaily.com/news/living_well/",
       "category": "ENERGY",
-      "formatType": "꿀팁",
-      "viralPoint": "공"
+      "formatType": "해외짜집기",
+      "viralPoint": "저장 (내 낮잠 습관 돌아보게 만드는 체크리스트형 콘텐츠)"
+    },
+    {
+      "topic": "AI가 측정하는 '생물학적 나이', 믿어도 될까",
+      "summary": "생체나이 측정·장수의학이 상업적으로 급부상 중이지만 임상 근거와 신뢰성은 아직 불완전하다는 지적이라 트렌드와 비판을 동시에 다룰 수 있음",
+      "source": "Nature Aging, \"Redesigning the algorithm of time\", 2026년 12월 2일, https://www.nature.com/articles/s41514-026-00589-x",
+      "category": "TREND",
+      "formatType": "",
+      "viralPoint": ""
     }
   ],
-  "rawResponse": "주제 1: \"단백질을 줄이면 더 오래 산다?\" — 고단백 장수 공식 뒤집기\n한줄요약: \"무조건 단백질 많이\"가 정답이라 믿어온 4050에게 완전히 반대되는 연구 결과라 논쟁 유발 최적\n출처: ScienceDaily, \"The Secret to a Longer Life May Involve Less Protein, Not Fewer Calories\", 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: RITUAL\n포맷유형: 공포유발\n바이럴포인트: 댓글 (단백질 보충제 먹는 사람들 반박/옹호 논쟁 유도)\n\n주제 2: 일주일에 한 번 집밥만 해도 치매 위험 67% 낮아진다?\n한줄요약: 거창한 치매 예방법 대신 \"요리\"라는 의외의 생활 습관이라 공유욕구 자극\n출처: ScienceDaily, \"This Simple Weekly Habit Is Linked to Up to 67% Lower Dementia Risk\", 2026년 12월 10일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장 (부모님께 공유하고 싶은 수치형 콘텐츠)\n\n주제 3: 잠을 못 자면 폐·간·뇌가 실제 나이보다 늙는다\n한줄요약: \"수면=뇌건강\"이라는 통념을 깨고 전신 장기 노화와 연결한 최신 연구라 공포감 자극\n출처: GeroScience, \"Association of sleep patterns with organ aging: a large community-based study\", 2026년 11월 24일, https://link.springer.com/article/10.1007/s11357-026-02633-w\n카테고리: ENERGY\n포맷유형: 생체나이\n바이럴포인트: 저장 (내 수면 습관 체크리스트로 활용)\n\n주제 4: 운동 안 해도 근육 늘었다? 중년 크레아틴 12주 실험\n한줄요약: 헬스 안 하는 4050도 보충제만으로 근력 증가 가능하다는 실용적 꿀팁이라 당장 적용 욕구 자극\n출처: ScienceDaily, \"12-week study found creatine supplementation helped middle-aged adults gain lean tissue and strength\", 2026년 12월 13일, https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장 (복용법/주의사항 정리형 콘텐츠로 저장률 높음)\n\n주제 5: 밤잠의 질은 '아침 햇빛'에서 결정된다\n한줄요약: 잠들기 직전 루틴만 신경 쓰던 통념을 깨고 아침 습관으로 포커스를 옮기는 실용 꿀팁\n출처: ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026년 12월 14일, https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 공"
+  "rawResponse": "주제 1: 근육이 빠지면 뇌도 늙는다? 치매 위험 신호\n한줄요약: 체중계 숫자보다 근육량이 뇌 건강의 진짜 지표일 수 있다는 최신 보도라 40대 이상에게 경각심을 줄 만함\n출처: ScienceDaily, Nutrition News, 2026년 12월 21일, https://www.sciencedaily.com/news/health_medicine/nutrition/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장 (내 근육량 체크해봐야겠다는 심리 자극)\n\n주제 2: 매일 먹던 멜라토닌, 심장에 위험 신호일 수도\n한줄요약: 수면 보조제로 흔히 쓰는 멜라토닌 장기 복용이 심부전·입원 위험과 연관됐다는 대규모 분석이라 복용자들의 불안을 건드림\n출처: ScienceDaily, Psychology Research News, 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/psychology/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글 (멜라토닌 복용 중인 지인 태그하며 논쟁 유발)\n\n주제 3: \"단백질 줄이면 더 오래 산다\"는 역설적 저속노화론\n한줄요약: 근감소 예방 위해 단백질 챙기라는 기존 상식과 정면충돌하는 주장이라 4050 사이 찬반 논쟁 유발 가능\n출처: ScienceDaily, Menopause News·Healthy Aging News, 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/menopause/ · https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: RITUAL\n포맷유형: 트렌드\n바이럴포인트: 공유 (단백질 챙겨먹던 사람들 사이 뜨거운 반응 예상)\n\n주제 4: 낮잠 많이 자면 건강하다는 착각, 뇌 노화 신호일 수도\n한줄요약: '낮잠=휴식'이라는 통념을 깨고 잦은 낮잠이 치매 위험과 연관될 수 있다는 해외 연구라 상식 역전 소재로 적합함\n출처: ScienceDaily, Living Well News, 2026년 12월 20일, https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 해외짜집기\n바이럴포인트: 저장 (내 낮잠 습관 돌아보게 만드는 체크리스트형 콘텐츠)\n\n주제 5: AI가 측정하는 '생물학적 나이', 믿어도 될까\n한줄요약: 생체나이 측정·장수의학이 상업적으로 급부상 중이지만 임상 근거와 신뢰성은 아직 불완전하다는 지적이라 트렌드와 비판을 동시에 다룰 수 있음\n출처: Nature Aging, \"Redesigning the algorithm of time\", 2026년 12월 2일, https://www.nature.com/articles/s41514-026-00589-x\n카테고리: TREND"
 }
