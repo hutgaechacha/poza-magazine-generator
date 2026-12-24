@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:02:13.185Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:10:22.412Z",
   "topics": [
     {
-      "topic": "근육이 빠지면 뇌도 늙는다? 치매 위험 신호",
-      "summary": "체중계 숫자보다 근육량이 뇌 건강의 진짜 지표일 수 있다는 최신 보도라 40대 이상에게 경각심을 줄 만함",
-      "source": "ScienceDaily, Nutrition News, 2026년 12월 21일, https://www.sciencedaily.com/news/health_medicine/nutrition/",
+      "topic": "근육 감소가 치매 위험 신호? \"다이어트보다 근육\"",
+      "summary": "체중 관리 차원으로만 여겨지던 근감소가 치매 위험과 연관됐다는 보도로, 4050의 운동 우선순위를 뒤흔드는 주제임",
+      "source": "ScienceDaily, \"Losing Muscle as You Age Could Signal a 42% Higher Risk of Dementia\", 2026-12-21",
       "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "저장 (내 근육량 체크해봐야겠다는 심리 자극)"
+      "viralPoint": "저장"
     },
     {
-      "topic": "매일 먹던 멜라토닌, 심장에 위험 신호일 수도",
-      "summary": "수면 보조제로 흔히 쓰는 멜라토닌 장기 복용이 심부전·입원 위험과 연관됐다는 대규모 분석이라 복용자들의 불안을 건드림",
-      "source": "ScienceDaily, Psychology Research News, 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/psychology/",
+      "topic": "단백질 많이 먹을수록 좋다? 350개 연구가 뒤집은 상식",
+      "summary": "\"고단백=건강\"이라는 통념에 반기를 드는 리뷰 연구로, 근감소를 걱정하는 4050에게 직접적 혼란과 논쟁을 유발함",
+      "source": "ScienceDaily, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds\", 2026-11-10",
       "category": "BODY",
       "formatType": "공포유발",
-      "viralPoint": "댓글 (멜라토닌 복용 중인 지인 태그하며 논쟁 유발)"
+      "viralPoint": "댓글"
     },
     {
-      "topic": "\"단백질 줄이면 더 오래 산다\"는 역설적 저속노화론",
-      "summary": "근감소 예방 위해 단백질 챙기라는 기존 상식과 정면충돌하는 주장이라 4050 사이 찬반 논쟁 유발 가능",
-      "source": "ScienceDaily, Menopause News·Healthy Aging News, 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/menopause/ · https://www.sciencedaily.com/news/health_medicine/healthy_aging/",
-      "category": "RITUAL",
-      "formatType": "트렌드",
-      "viralPoint": "공유 (단백질 챙겨먹던 사람들 사이 뜨거운 반응 예상)"
-    },
-    {
-      "topic": "낮잠 많이 자면 건강하다는 착각, 뇌 노화 신호일 수도",
-      "summary": "'낮잠=휴식'이라는 통념을 깨고 잦은 낮잠이 치매 위험과 연관될 수 있다는 해외 연구라 상식 역전 소재로 적합함",
-      "source": "ScienceDaily, Living Well News, 2026년 12월 20일, https://www.sciencedaily.com/news/living_well/",
+      "topic": "마그네슘 먹는데 왜 안 자져요? 수면 보충제의 배신",
+      "summary": "수면 보조제 대신 '낮의 빛 노출'이 진짜 핵심이라는 연구로, 보충제 맹신을 깨는 실용적 꿀팁 콘텐츠임",
+      "source": "ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026-12-14",
       "category": "ENERGY",
-      "formatType": "해외짜집기",
-      "viralPoint": "저장 (내 낮잠 습관 돌아보게 만드는 체크리스트형 콘텐츠)"
+      "formatType": "꿀팁",
+      "viralPoint": "저장"
     },
     {
-      "topic": "AI가 측정하는 '생물학적 나이', 믿어도 될까",
-      "summary": "생체나이 측정·장수의학이 상업적으로 급부상 중이지만 임상 근거와 신뢰성은 아직 불완전하다는 지적이라 트렌드와 비판을 동시에 다룰 수 있음",
-      "source": "Nature Aging, \"Redesigning the algorithm of time\", 2026년 12월 2일, https://www.nature.com/articles/s41514-026-00589-x",
-      "category": "TREND",
-      "formatType": "",
-      "viralPoint": ""
+      "topic": "운동 안 해도 근육이 생긴다? 크레아틴의 반전",
+      "summary": "운동 없이 크레아틴만으로 중년 근력이 증가했다는 12주 연구 결과로, \"운동 못해도 방법 있다\"는 희망을 자극함",
+      "source": "ScienceDaily, \"Creatine May Help Build Muscle and Strength Even Without Exercise\", 2026-12-13",
+      "category": "BODY",
+      "formatType": "꿀팁",
+      "viralPoint": "공유"
+    },
+    {
+      "topic": "2주 만에 뇌가 변한다? 초가공식품의 숨겨진 공격",
+      "summary": "짧은 기간의 초가공식품 섭취만으로 뇌의 보상·자기조절 반응이 바뀌었다는 연구로, 평소 식습관에 대한 불안을 직접 자극함",
+      "source": "ScienceDaily, \"Ultra-Processed Foods May Change Your Brain in Just Two Weeks\", 2026-12-02",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "댓글"
     }
   ],
-  "rawResponse": "주제 1: 근육이 빠지면 뇌도 늙는다? 치매 위험 신호\n한줄요약: 체중계 숫자보다 근육량이 뇌 건강의 진짜 지표일 수 있다는 최신 보도라 40대 이상에게 경각심을 줄 만함\n출처: ScienceDaily, Nutrition News, 2026년 12월 21일, https://www.sciencedaily.com/news/health_medicine/nutrition/\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장 (내 근육량 체크해봐야겠다는 심리 자극)\n\n주제 2: 매일 먹던 멜라토닌, 심장에 위험 신호일 수도\n한줄요약: 수면 보조제로 흔히 쓰는 멜라토닌 장기 복용이 심부전·입원 위험과 연관됐다는 대규모 분석이라 복용자들의 불안을 건드림\n출처: ScienceDaily, Psychology Research News, 2026년 12월 6일, https://www.sciencedaily.com/news/health_medicine/psychology/\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글 (멜라토닌 복용 중인 지인 태그하며 논쟁 유발)\n\n주제 3: \"단백질 줄이면 더 오래 산다\"는 역설적 저속노화론\n한줄요약: 근감소 예방 위해 단백질 챙기라는 기존 상식과 정면충돌하는 주장이라 4050 사이 찬반 논쟁 유발 가능\n출처: ScienceDaily, Menopause News·Healthy Aging News, 2026년 12월 16일, https://www.sciencedaily.com/news/health_medicine/menopause/ · https://www.sciencedaily.com/news/health_medicine/healthy_aging/\n카테고리: RITUAL\n포맷유형: 트렌드\n바이럴포인트: 공유 (단백질 챙겨먹던 사람들 사이 뜨거운 반응 예상)\n\n주제 4: 낮잠 많이 자면 건강하다는 착각, 뇌 노화 신호일 수도\n한줄요약: '낮잠=휴식'이라는 통념을 깨고 잦은 낮잠이 치매 위험과 연관될 수 있다는 해외 연구라 상식 역전 소재로 적합함\n출처: ScienceDaily, Living Well News, 2026년 12월 20일, https://www.sciencedaily.com/news/living_well/\n카테고리: ENERGY\n포맷유형: 해외짜집기\n바이럴포인트: 저장 (내 낮잠 습관 돌아보게 만드는 체크리스트형 콘텐츠)\n\n주제 5: AI가 측정하는 '생물학적 나이', 믿어도 될까\n한줄요약: 생체나이 측정·장수의학이 상업적으로 급부상 중이지만 임상 근거와 신뢰성은 아직 불완전하다는 지적이라 트렌드와 비판을 동시에 다룰 수 있음\n출처: Nature Aging, \"Redesigning the algorithm of time\", 2026년 12월 2일, https://www.nature.com/articles/s41514-026-00589-x\n카테고리: TREND"
+  "rawResponse": "주제 1: 근육 감소가 치매 위험 신호? \"다이어트보다 근육\"\n한줄요약: 체중 관리 차원으로만 여겨지던 근감소가 치매 위험과 연관됐다는 보도로, 4050의 운동 우선순위를 뒤흔드는 주제임\n출처: ScienceDaily, \"Losing Muscle as You Age Could Signal a 42% Higher Risk of Dementia\", 2026-12-21\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 저장\n\n주제 2: 단백질 많이 먹을수록 좋다? 350개 연구가 뒤집은 상식\n한줄요약: \"고단백=건강\"이라는 통념에 반기를 드는 리뷰 연구로, 근감소를 걱정하는 4050에게 직접적 혼란과 논쟁을 유발함\n출처: ScienceDaily, \"Eating Less Protein Could Slow Aging, Review of 350 Studies Finds\", 2026-11-10\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 댓글\n\n주제 3: 마그네슘 먹는데 왜 안 자져요? 수면 보충제의 배신\n한줄요약: 수면 보조제 대신 '낮의 빛 노출'이 진짜 핵심이라는 연구로, 보충제 맹신을 깨는 실용적 꿀팁 콘텐츠임\n출처: ScienceDaily, \"The Secret to Deeper, More Restorative Sleep May Begin Long Before Bedtime\", 2026-12-14\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장\n\n주제 4: 운동 안 해도 근육이 생긴다? 크레아틴의 반전\n한줄요약: 운동 없이 크레아틴만으로 중년 근력이 증가했다는 12주 연구 결과로, \"운동 못해도 방법 있다\"는 희망을 자극함\n출처: ScienceDaily, \"Creatine May Help Build Muscle and Strength Even Without Exercise\", 2026-12-13\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 공유\n\n주제 5: 2주 만에 뇌가 변한다? 초가공식품의 숨겨진 공격\n한줄요약: 짧은 기간의 초가공식품 섭취만으로 뇌의 보상·자기조절 반응이 바뀌었다는 연구로, 평소 식습관에 대한 불안을 직접 자극함\n출처: ScienceDaily, \"Ultra-Processed Foods May Change Your Brain in Just Two Weeks\", 2026-12-02\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글"
 }
