@@ -1,39 +1,47 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:29:21.802Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:46:40.414Z",
   "topics": [
     {
-      "topic": "폐경 호르몬치료, 치매를 막아줄까 — 아직은 \"글쎄\"",
-      "summary": "폐경 후 뇌 노화와 호르몬 치료의 연관성이 Nature에 보도되며 4050 여성의 불안을 자극하는 동시에, 성급한 기대에 경고를 던지는 시의성 있는 주제임",
-      "source": "Nature, 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y",
+      "topic": "수면 부족, 뇌를 조용히 늙게 만드는 습관",
+      "summary": "짧은 수면·잦은 낮잠·수면장애가 뇌 노화·치매 위험과 연관된다는 보도가 12월 집중 조명됨. 4050 수면 불안을 직접 자극하는 소재.",
+      "source": "ScienceDaily, \"These 3 Common Sleep Habits May Be Quietly Aging Your Brain\" (2026-12-20, https://www.sciencedaily.com/news/living_well/)",
       "category": "MIND",
       "formatType": "공포유발",
-      "viralPoint": "댓글(내 얘기인가 하는 자기 진단 댓글 유도) + 공유(호르몬 치료 중인 지인 태그)"
+      "viralPoint": "댓글(본인 수면습관 자가진단 유도)"
     },
     {
-      "topic": "낮잠 자주 자면 뇌가 늙는다? 수면습관 3가지 경고 신호",
-      "summary": "ScienceDaily가 12월 20일 보도한 \"조용히 뇌를 늙게 하는 수면습관 3가지\"는 치매 불안이 큰 4050 세대에게 즉각적인 자기점검 욕구를 일으키는 소재임",
-      "source": "ScienceDaily, 2026년 12월 20일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
-      "category": "ENERGY",
-      "formatType": "기억력",
-      "viralPoint": "저장(체크리스트 형태로 소장 욕구) + 댓글(해당 습관 몇 개인지 고백)"
+      "topic": "콜라겐 먹었는데 피부는 그대로? 메타분석이 뒤집은 진실",
+      "summary": "경구 콜라겐의 항노화 효과를 뒷받침해온 기존 메타분석들이 신뢰하기 어렵다는 10월 논문 발표, 보충제 맹신에 경종.",
+      "source": "Journal of Cosmetic Dermatology, \"Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable\" (2026년 10월, https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/jocd.71208)",
+      "category": "BODY",
+      "formatType": "해외짜집기",
+      "viralPoint": "저장(콜라겐 구매 전 체크리스트)"
     },
     {
-      "topic": "잠은 밤이 아니라 낮에 결정된다 — 빛 노출 타이밍의 비밀",
-      "summary": "숙면의 비밀이 취침 루틴이 아닌 낮 동안의 빛 노출에 있다는 보도가 나오며, 기존 수면 상식을 뒤집는 실용적 꿀팁 콘텐츠로 적합함",
-      "source": "ScienceDaily, 2026년 12월 14일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/",
+      "topic": "한국인 건강관심 1위, 식단 아닌 '이것'으로 바뀌었다",
+      "summary": "2026 국내 웰니스 조사에서 식단(44.3%)을 제치고 수면(54.0%)·스트레스(51.9%)가 1·2위 차지, 평균 수면시간은 권장보다 1시간24분 부족.",
+      "source": "아시아타임즈, 「한국인 건강관심 '몸'서 '쉼'으로…수면·스트레스 식단 제쳤다」 (2026-11-11, https://www.asiatime.co.kr/article/20261025500065)",
       "category": "RITUAL",
-      "formatType": "꿀팁",
-      "viralPoint": "저장(당장 적용 가능한 루틴표) + 공유(아침형 인간 지인에게 공유)"
+      "formatType": "트렌드",
+      "viralPoint": "공유(내 수면시간 체크 유도)"
     },
     {
-      "topic": "100세 넘게 사는 사람들의 장에는 공통점이 있다",
-      "summary": "장수인의 장내세균 특징을 다룬 해외 보도를 통해 장건강=장수라는 공식에 대한 궁금증과 저장 욕구를 자극할 수 있는 소재임",
-      "source": "ScienceDaily",
-      "category": "미분류",
-      "formatType": "",
-      "viralPoint": ""
+      "topic": "장 속 세균이 기억력을 좌우한다? 스탠퍼드의 놀라운 발견",
+      "summary": "노화한 장내세균이 장-뇌 소통을 방해해 기억 저하를 유발한다는 12월 연구 보도, 아직 동물실험 단계지만 장건강-뇌건강 연결 화제성 높음.",
+      "source": "ScienceDaily, \"Stanford Scientists Discover a Surprising Way to Reverse Memory Loss Through the Gut\" (2026-12-24, https://www.sciencedaily.com/news/health_medicine/healthy_aging/)",
+      "category": "BODY",
+      "formatType": "해외짜집기",
+      "viralPoint": "저장(장-뇌 연결 정보 아카이빙)"
+    },
+    {
+      "topic": "걷기만으론 부족하다, 55세 이후 반드시 챙겨야 할 근력관리",
+      "summary": "장수 전문가들이 꼽은 '최악의 건강습관' 중 하나로 걷기만으로 근력운동을 대체할 수 없다는 점을 지적, 4050 근손실 불안과 직결.",
+      "source": "FOX 5 Atlanta, \"Worst health habits for people 55 and up, according to longevity experts\" (2026-12-21, https://www.fox5atlanta.com/news/worst-health-habits-people-55-up-according-longevity-experts)",
+      "category": "ENERGY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(연령별 근력관리 체크리스트)"
     }
   ],
-  "rawResponse": "주제 1: 폐경 호르몬치료, 치매를 막아줄까 — 아직은 \"글쎄\"\n한줄요약: 폐경 후 뇌 노화와 호르몬 치료의 연관성이 Nature에 보도되며 4050 여성의 불안을 자극하는 동시에, 성급한 기대에 경고를 던지는 시의성 있는 주제임\n출처: Nature, 2026년 11월 24일, https://www.nature.com/articles/d41586-026-03667-y\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(내 얘기인가 하는 자기 진단 댓글 유도) + 공유(호르몬 치료 중인 지인 태그)\n\n주제 2: 낮잠 자주 자면 뇌가 늙는다? 수면습관 3가지 경고 신호\n한줄요약: ScienceDaily가 12월 20일 보도한 \"조용히 뇌를 늙게 하는 수면습관 3가지\"는 치매 불안이 큰 4050 세대에게 즉각적인 자기점검 욕구를 일으키는 소재임\n출처: ScienceDaily, 2026년 12월 20일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: ENERGY\n포맷유형: 기억력\n바이럴포인트: 저장(체크리스트 형태로 소장 욕구) + 댓글(해당 습관 몇 개인지 고백)\n\n주제 3: 잠은 밤이 아니라 낮에 결정된다 — 빛 노출 타이밍의 비밀\n한줄요약: 숙면의 비밀이 취침 루틴이 아닌 낮 동안의 빛 노출에 있다는 보도가 나오며, 기존 수면 상식을 뒤집는 실용적 꿀팁 콘텐츠로 적합함\n출처: ScienceDaily, 2026년 12월 14일, https://www.sciencedaily.com/news/health_medicine/staying_healthy/\n카테고리: RITUAL\n포맷유형: 꿀팁\n바이럴포인트: 저장(당장 적용 가능한 루틴표) + 공유(아침형 인간 지인에게 공유)\n\n주제 4: 100세 넘게 사는 사람들의 장에는 공통점이 있다\n한줄요약: 장수인의 장내세균 특징을 다룬 해외 보도를 통해 장건강=장수라는 공식에 대한 궁금증과 저장 욕구를 자극할 수 있는 소재임\n출처: ScienceDaily"
+  "rawResponse": "주제 1: 수면 부족, 뇌를 조용히 늙게 만드는 습관\n한줄요약: 짧은 수면·잦은 낮잠·수면장애가 뇌 노화·치매 위험과 연관된다는 보도가 12월 집중 조명됨. 4050 수면 불안을 직접 자극하는 소재.\n출처: ScienceDaily, \"These 3 Common Sleep Habits May Be Quietly Aging Your Brain\" (2026-12-20, https://www.sciencedaily.com/news/living_well/)\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(본인 수면습관 자가진단 유도)\n\n주제 2: 콜라겐 먹었는데 피부는 그대로? 메타분석이 뒤집은 진실\n한줄요약: 경구 콜라겐의 항노화 효과를 뒷받침해온 기존 메타분석들이 신뢰하기 어렵다는 10월 논문 발표, 보충제 맹신에 경종.\n출처: Journal of Cosmetic Dermatology, \"Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable\" (2026년 10월, https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/jocd.71208)\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 저장(콜라겐 구매 전 체크리스트)\n\n주제 3: 한국인 건강관심 1위, 식단 아닌 '이것'으로 바뀌었다\n한줄요약: 2026 국내 웰니스 조사에서 식단(44.3%)을 제치고 수면(54.0%)·스트레스(51.9%)가 1·2위 차지, 평균 수면시간은 권장보다 1시간24분 부족.\n출처: 아시아타임즈, 「한국인 건강관심 '몸'서 '쉼'으로…수면·스트레스 식단 제쳤다」 (2026-11-11, https://www.asiatime.co.kr/article/20261025500065)\n카테고리: RITUAL\n포맷유형: 트렌드\n바이럴포인트: 공유(내 수면시간 체크 유도)\n\n주제 4: 장 속 세균이 기억력을 좌우한다? 스탠퍼드의 놀라운 발견\n한줄요약: 노화한 장내세균이 장-뇌 소통을 방해해 기억 저하를 유발한다는 12월 연구 보도, 아직 동물실험 단계지만 장건강-뇌건강 연결 화제성 높음.\n출처: ScienceDaily, \"Stanford Scientists Discover a Surprising Way to Reverse Memory Loss Through the Gut\" (2026-12-24, https://www.sciencedaily.com/news/health_medicine/healthy_aging/)\n카테고리: BODY\n포맷유형: 해외짜집기\n바이럴포인트: 저장(장-뇌 연결 정보 아카이빙)\n\n주제 5: 걷기만으론 부족하다, 55세 이후 반드시 챙겨야 할 근력관리\n한줄요약: 장수 전문가들이 꼽은 '최악의 건강습관' 중 하나로 걷기만으로 근력운동을 대체할 수 없다는 점을 지적, 4050 근손실 불안과 직결.\n출처: FOX 5 Atlanta, \"Worst health habits for people 55 and up, according to longevity experts\" (2026-12-21, https://www.fox5atlanta.com/news/worst-health-habits-people-55-up-according-longevity-experts)\n카테고리: ENERGY\n포맷유형: 꿀팁\n바이럴포인트: 저장(연령별 근력관리 체크리스트)"
 }
