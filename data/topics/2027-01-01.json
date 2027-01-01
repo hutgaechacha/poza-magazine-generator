@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T01:48:01.155Z",
+  "topics": [
+    {
+      "topic": "생물학적 나이, 숫자 하나로 믿어도 될까",
+      "summary": "'노화 시계'로 건강수명을 예측·처방한다는 홍보가 쏟아지지만, 정작 임상에서 검증된 지표인지에 대한 회의론이 동시에 제기되는 시점임",
+      "source": "npj Aging, \"Redesigning the algorithm of time: a call for integral longevity and personalized geromedicine\", 2026-12-02, https://www.nature.com/articles/s41514-026-00589-x",
+      "category": "TREND",
+      "formatType": "생체나이",
+      "viralPoint": "댓글(내 생체나이 검사 믿을만한지 갑론을박 유도)"
+    },
+    {
+      "topic": "몇 시간 잤냐보다 '언제 잤",
+      "summary": "",
+      "source": "",
+      "category": "미분류",
+      "formatType": "",
+      "viralPoint": ""
+    }
+  ],
+  "rawResponse": "주제 1: 생물학적 나이, 숫자 하나로 믿어도 될까\n한줄요약: '노화 시계'로 건강수명을 예측·처방한다는 홍보가 쏟아지지만, 정작 임상에서 검증된 지표인지에 대한 회의론이 동시에 제기되는 시점임\n출처: npj Aging, \"Redesigning the algorithm of time: a call for integral longevity and personalized geromedicine\", 2026-12-02, https://www.nature.com/articles/s41514-026-00589-x\n카테고리: TREND\n포맷유형: 생체나이\n바이럴포인트: 댓글(내 생체나이 검사 믿을만한지 갑론을박 유도)\n\n주제 2: 몇 시간 잤냐보다 '언제 잤"
+}
