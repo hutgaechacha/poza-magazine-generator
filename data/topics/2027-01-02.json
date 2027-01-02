@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:50:00.103Z",
+  "topics": [
+    {
+      "topic": "\"코르티솔 디톡스\" 루틴, 정말 효과 있을까",
+      "summary": "스트레스 호르몬을 낮춘다는 루틴·제품이 SNS에서 유행했지만 전문가들은 과학적 근거 부족을 지적함. 4050이 속기 쉬운 건강 정보 검증 콘텐츠로 적합함",
+      "source": "Associated Press, \"A guide to the (sometimes strange) health advice you may have seen in 2026\", 2026-12-28",
+      "category": "MIND",
+      "formatType": "공포유발",
+      "viralPoint": "댓글(나도 속았다/주변에 알려야 한다는 반응 유도)"
+    },
+    {
+      "topic": "호르몬 치료, 폐경 증상엔 맞지만 치매 예방은 아직 증명 안 됐다",
+      "summary": "폐경기 호르몬 치료가 뇌·심장 건강까지 지켜준다는 주장이 확산 중이나 뉴욕타임스는 증상 완화와 질병 예방 근거를 명확히 구분해야 한다고 짚음. 4050 여성 타겟의 민감한 불안 주제",
+      "source": "The New York Times, \"Can Hormone Therapy Help With All Kinds of Health Conditions?\", 2026-12-08",
+      "category": "BODY",
+      "formatType": "공포유발",
+      "viralPoint": "저장(나중에 병원 상담 시 참고하려는 심리)"
+    },
+    {
+      "topic": "2027년 웰니스 1순위는 \"살 빼기\"가 아니라 \"근력\"이다",
+      "summary": "미국 대형 웰니스 기업 설문에서 체중감량보다 근력 향상이 최우선 목표로 꼽힘. 저속노화 담론이 숫자(체중)에서 기능(근력)으로 옮겨가는 흐름을 보여주는 최신 트렌드",
+      "source": "Life Time, \"2027 State of Life Wellness Survey\", 2026-12-28, Morningstar/PR Newswire",
+      "category": "TREND",
+      "formatType": "트렌드",
+      "viralPoint": "공유(내 목표도 이거였다는 공감 유도)"
+    },
+    {
+      "topic": "단백질 많이 먹으면 근육 는다는 건 착각일 수 있다",
+      "summary": "저속노화 콘텐츠의 단골 공식인 '단백질=근육'이 최신 리뷰에서 개인차·운동 병행 여부에 따라 결과가 갈린다는 반박이 나옴. 실용적 꿀팁형 콘텐츠로 변환 가능",
+      "source": "Nutrients, \"Protein Nutrition and Muscle Aging\", 2026-12-10, DOI: 10.3390/nu18244171",
+      "category": "BODY",
+      "formatType": "꿀팁",
+      "viralPoint": "저장(식단 루틴 재점검 욕구 자극)"
+    },
+    {
+      "topic": "폐경 후엔 고강도 운동보다 요가가 나을 수도 있다는 연구",
+      "summary": "하타 요가와 HIIT를 비교한 무작위 임상시험에서 요가 그룹의 근육·보행·악력 지표가 더 크게 개선됨. \"무조건 빡세게",
+      "source": "",
+      "category": "미분류",
+      "formatType": "",
+      "viralPoint": ""
+    }
+  ],
+  "rawResponse": "주제 1: \"코르티솔 디톡스\" 루틴, 정말 효과 있을까\n한줄요약: 스트레스 호르몬을 낮춘다는 루틴·제품이 SNS에서 유행했지만 전문가들은 과학적 근거 부족을 지적함. 4050이 속기 쉬운 건강 정보 검증 콘텐츠로 적합함\n출처: Associated Press, \"A guide to the (sometimes strange) health advice you may have seen in 2026\", 2026-12-28\n카테고리: MIND\n포맷유형: 공포유발\n바이럴포인트: 댓글(나도 속았다/주변에 알려야 한다는 반응 유도)\n\n주제 2: 호르몬 치료, 폐경 증상엔 맞지만 치매 예방은 아직 증명 안 됐다\n한줄요약: 폐경기 호르몬 치료가 뇌·심장 건강까지 지켜준다는 주장이 확산 중이나 뉴욕타임스는 증상 완화와 질병 예방 근거를 명확히 구분해야 한다고 짚음. 4050 여성 타겟의 민감한 불안 주제\n출처: The New York Times, \"Can Hormone Therapy Help With All Kinds of Health Conditions?\", 2026-12-08\n카테고리: BODY\n포맷유형: 공포유발\n바이럴포인트: 저장(나중에 병원 상담 시 참고하려는 심리)\n\n주제 3: 2027년 웰니스 1순위는 \"살 빼기\"가 아니라 \"근력\"이다\n한줄요약: 미국 대형 웰니스 기업 설문에서 체중감량보다 근력 향상이 최우선 목표로 꼽힘. 저속노화 담론이 숫자(체중)에서 기능(근력)으로 옮겨가는 흐름을 보여주는 최신 트렌드\n출처: Life Time, \"2027 State of Life Wellness Survey\", 2026-12-28, Morningstar/PR Newswire\n카테고리: TREND\n포맷유형: 트렌드\n바이럴포인트: 공유(내 목표도 이거였다는 공감 유도)\n\n주제 4: 단백질 많이 먹으면 근육 는다는 건 착각일 수 있다\n한줄요약: 저속노화 콘텐츠의 단골 공식인 '단백질=근육'이 최신 리뷰에서 개인차·운동 병행 여부에 따라 결과가 갈린다는 반박이 나옴. 실용적 꿀팁형 콘텐츠로 변환 가능\n출처: Nutrients, \"Protein Nutrition and Muscle Aging\", 2026-12-10, DOI: 10.3390/nu18244171\n카테고리: BODY\n포맷유형: 꿀팁\n바이럴포인트: 저장(식단 루틴 재점검 욕구 자극)\n\n주제 5: 폐경 후엔 고강도 운동보다 요가가 나을 수도 있다는 연구\n한줄요약: 하타 요가와 HIIT를 비교한 무작위 임상시험에서 요가 그룹의 근육·보행·악력 지표가 더 크게 개선됨. \"무조건 빡세게"
+}
